@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ed2726">
+  <meta name="robots" content="noindex, follow">
+  <title>{{title}} | The House of Boxer</title>
+  <meta name="description" content="{{description}}">
+  <meta property="og:title" content="{{title}} | The House of Boxer">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:type" content="{{ogType}}">
+  <meta name="twitter:card" content="summary_large_image">
+  {{canonical}}
+  <link rel="stylesheet" href="/house-of-boxer/css/theme.css">
+  <link rel="stylesheet" href="/house-of-boxer/css/site.css">
+  <link rel="stylesheet" href="/house-of-boxer/css/riot-home.css">
+  <link rel="stylesheet" href="/shared/components/galleries/media.css">
+  <script src="/shared/components/galleries/media-viewer.js" type="module"></script>
+  <script src="/house-of-boxer/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  {{header}}
+  <main id="main" tabindex="-1">{{content}}</main>
+  {{footer}}
+  <dialog id="archive-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header"><h2 id="dialog-title">The archive</h2><button class="dialog-close" type="button" aria-label="Close dialog">×</button></div>
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>

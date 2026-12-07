@@ -1,0 +1,19 @@
+{
+  "id": "property-leash-library",
+  "slug": "leash-library",
+  "name": "The Leash Library",
+  "description": "A distinct In Good Paws property dedicated to life with dogs.",
+  "tagline": null,
+  "route": "/leash-library/",
+  "primaryThemeId": "theme-12",
+  "status": "planned",
+  "public": true,
+  "variationIds": [
+    "variation-leash-library-memento-canis",
+    "variation-leash-library-canine-almanac"
+  ],
+  "experienceIds": [
+    "experience-the-dogs-that-made-me",
+    "experience-four-legged-philosophers"
+  ]
+}

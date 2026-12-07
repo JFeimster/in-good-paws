@@ -1,0 +1,12 @@
+:root {
+  --paper: #f3eee2;
+  --ink: #11110f;
+  --red: #ed2726;
+  --yellow: #ffdf21;
+  --muted: #57564f;
+  --line: 2px solid var(--ink);
+  --display: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  --body: Arial, Helvetica, sans-serif;
+  --hand: Georgia, 'Times New Roman', serif;
+  --gutter: clamp(18px, 3.4vw, 56px);
+}

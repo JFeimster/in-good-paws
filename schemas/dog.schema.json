@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://in-good-paws.local/schemas/dog.schema.json",
+  "title": "Dog",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "slug",
+    "displayOrder"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "slug": {
+      "type": "string",
+      "minLength": 1
+    },
+    "displayOrder": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Canonical default display order across properties."
+    }
+  },
+  "additionalProperties": true
+}

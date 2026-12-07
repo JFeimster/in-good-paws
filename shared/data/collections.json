@@ -1,0 +1,131 @@
+[
+  {
+    "id": "collection-the-dogs-that-made-me",
+    "slug": "the-dogs-that-made-me",
+    "title": "The Dogs That Made Me",
+    "description": null,
+    "storyIds": [
+      "story-01",
+      "story-02",
+      "story-03",
+      "story-ginger-farewell"
+    ],
+    "mediaIds": [
+      "media-youtube-FP3eRxct4Hw",
+      "media-youtube-z75IeZ5Hz4Y",
+      "media-youtube-dCV2xG6L5Ak"
+    ],
+    "dogIds": [],
+    "propertyIds": [
+      "property-memento-canis",
+      "property-house-of-boxer"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "collection-the-four-legged-philosophers",
+    "slug": "the-four-legged-philosophers",
+    "title": "The Four-Legged Philosophers",
+    "description": null,
+    "storyIds": [
+      "story-04"
+    ],
+    "mediaIds": [],
+    "dogIds": [],
+    "propertyIds": [
+      "property-memento-canis"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "collection-man-s-best-wingman",
+    "slug": "man-s-best-wingman",
+    "title": "Man’s Best Wingman",
+    "description": null,
+    "storyIds": [
+      "story-04"
+    ],
+    "mediaIds": [],
+    "dogIds": [],
+    "propertyIds": [
+      "property-memento-canis",
+      "property-house-of-boxer"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "collection-letters-to-good-dogs",
+    "slug": "letters-to-good-dogs",
+    "title": "Letters to Good Dogs",
+    "description": null,
+    "storyIds": [],
+    "mediaIds": [],
+    "dogIds": [],
+    "propertyIds": [
+      "property-memento-canis"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "collection-of-dogs-and-mortals",
+    "slug": "of-dogs-and-mortals",
+    "title": "Of Dogs and Mortals",
+    "description": null,
+    "storyIds": [
+      "story-01",
+      "story-02",
+      "story-03",
+      "story-ginger-farewell"
+    ],
+    "mediaIds": [
+      "media-youtube-dCV2xG6L5Ak"
+    ],
+    "dogIds": [],
+    "propertyIds": [
+      "property-memento-canis"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "collection-life-in-pictures",
+    "slug": "life-in-pictures",
+    "title": "Life in Pictures",
+    "description": null,
+    "storyIds": [],
+    "mediaIds": [
+      "media-youtube-FP3eRxct4Hw",
+      "media-youtube-LvqtQvYUV_w",
+      "media-youtube-z75IeZ5Hz4Y",
+      "media-youtube-dCV2xG6L5Ak"
+    ],
+    "dogIds": [],
+    "propertyIds": [
+      "property-memento-canis",
+      "property-house-of-boxer"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "collection-the-forever-pack",
+    "slug": "the-forever-pack",
+    "title": "The Forever Pack",
+    "description": null,
+    "storyIds": [
+      "story-01",
+      "story-02",
+      "story-03",
+      "story-ginger-farewell"
+    ],
+    "mediaIds": [
+      "media-youtube-FP3eRxct4Hw",
+      "media-youtube-z75IeZ5Hz4Y",
+      "media-youtube-dCV2xG6L5Ak"
+    ],
+    "dogIds": [],
+    "propertyIds": [
+      "property-memento-canis",
+      "property-house-of-boxer"
+    ],
+    "status": "concept"
+  }
+]

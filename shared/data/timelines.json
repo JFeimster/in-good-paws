@@ -1,0 +1,70 @@
+[
+  {
+    "id": "timeline-ginger-2017-introduction",
+    "date": "2017-03-25",
+    "dateMeaning": "Facebook post date, not verified capture or adoption date",
+    "title": "Introducing Ginger / coming home",
+    "description": "Two family posts introduced Ginger and described her planned homecoming.",
+    "dogIds": [
+      "dog-ginger"
+    ],
+    "mediaIds": [
+      "media-owner-ginger-2017-03-25-family-announcement-facebook",
+      "media-owner-ginger-2017-03-25-coming-home-facebook"
+    ],
+    "verificationStatus": "verified",
+    "visibility": "public",
+    "evidence": "Owner-supplied archived Facebook posts"
+  },
+  {
+    "id": "timeline-brutus-passing",
+    "date": "2020-10-12",
+    "dateMeaning": "Documented date of passing",
+    "title": "Remembering Brutus",
+    "description": "Jason recorded Brutus’s passing in his original tribute.",
+    "dogIds": [
+      "dog-brutus"
+    ],
+    "storyIds": [
+      "story-01"
+    ],
+    "mediaIds": [],
+    "verificationStatus": "verified",
+    "visibility": "public",
+    "evidence": "story-01"
+  },
+  {
+    "id": "timeline-coco-passing",
+    "date": "2021-09-28",
+    "dateMeaning": "Documented date of passing",
+    "title": "Remembering Coco",
+    "description": "Jason recorded Coco’s passing in his original tribute.",
+    "dogIds": [
+      "dog-coco"
+    ],
+    "storyIds": [
+      "story-02"
+    ],
+    "mediaIds": [],
+    "verificationStatus": "verified",
+    "visibility": "public",
+    "evidence": "story-02"
+  },
+  {
+    "id": "timeline-coco-tribute",
+    "date": "2021-11-18",
+    "dateMeaning": "Article publication date",
+    "title": "A tribute to Coco",
+    "description": "The original tribute recalls Coco and Ginger’s promise to look after the family.",
+    "dogIds": [
+      "dog-coco"
+    ],
+    "storyIds": [
+      "story-03"
+    ],
+    "mediaIds": [],
+    "verificationStatus": "verified",
+    "visibility": "public",
+    "evidence": "story-03"
+  }
+]

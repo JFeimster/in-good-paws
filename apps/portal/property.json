@@ -1,0 +1,16 @@
+{
+  "id": "property-portal",
+  "slug": "portal",
+  "name": "In Good Paws",
+  "description": "A distinct In Good Paws property dedicated to life with dogs.",
+  "tagline": "A life shared with good dogs.",
+  "route": "/",
+  "primaryThemeId": "theme-04",
+  "status": "planned",
+  "public": true,
+  "variationIds": [
+    "variation-portal-noble-beasts",
+    "variation-portal-evergreen-estate"
+  ],
+  "experienceIds": []
+}

@@ -1,0 +1,2 @@
+import {chromium} from 'playwright';
+const b=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});const p=await b.newPage({viewport:{width:1440,height:900}});await p.goto('http://127.0.0.1:3897/house-of-boxer/',{waitUntil:'networkidle'});await p.screenshot({path:'previews/phase-02h/before-desktop.png',fullPage:true});await p.screenshot({path:'previews/phase-02h/before-fold.png'});await b.close();
