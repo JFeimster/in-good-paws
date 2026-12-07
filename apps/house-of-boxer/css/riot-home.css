@@ -106,8 +106,8 @@
   filter: drop-shadow(5px 2px 0 var(--cream));
 }
 .riot-crown {
-  position: absolute; z-index: 5; left: 54%; top: 8px; width: 76px;
-  color: var(--yellow); transform: rotate(-14deg);
+  position: absolute; z-index: 5; left: 42%; top: 2px; width: 67px;
+  color: var(--yellow); transform: rotate(-17deg);
   filter: drop-shadow(2px 3px 0 var(--ink));
   pointer-events: none;
 }
@@ -151,9 +151,9 @@
 .riot-alibis p { font-size: 15px; max-width: 180px; margin-bottom: 18px; }
 .riot-alibis img {
   position: absolute; z-index: 1; right: -11%; bottom: 0;
-  height: 84%; width: 63%; object-fit: cover; object-position: center 18%;
-  filter: grayscale(1) contrast(1.22) drop-shadow(-3px 0 var(--cream));
-  clip-path: polygon(0 6%,98% 0,100% 100%,0 100%);
+  height: 94%; width: 64%; object-fit: contain; object-position: bottom right;
+  background: transparent; filter: grayscale(1) contrast(1.04) drop-shadow(-2px 1px 0 var(--cream));
+  clip-path: none;
 }
 .riot-check {
   position: absolute; z-index: 2; bottom: 0; left: 0;
@@ -373,6 +373,43 @@ body:has(.riot-home) .footer-bottom span:nth-child(2) { font-size: 0; }
 body:has(.riot-home) .footer-bottom span:nth-child(2)::after {
   content: 'Family archive · Authentic portraits'; font-size: 11px;
 }
+/*
+ * Tablet and compact-desktop editorial break: full five-card/four-module
+ * composition is for wide viewports only. Prevent cramped copy at 950–1150px.
+ */
+@media (min-width: 651px) and (max-width: 1180px) {
+  .riot-features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .riot-feature { min-width: 0; min-height: 250px; }
+  .riot-feature:nth-child(2) { border-right: 0; }
+  .riot-feature:last-child {
+    grid-column: 1 / -1;
+    min-height: 234px;
+    border-top: 4px solid var(--ink);
+  }
+  .riot-feature-nonsense > div:first-child { width: 47%; }
+  .riot-feature-nonsense .riot-feature-photo {
+    width: 44%; object-position: center 21%;
+  }
+  .riot-pack-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .riot-dog-photo { height: clamp(205px, 23vw, 255px); }
+  .riot-discovery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .riot-discovery { min-width: 0; }
+  .riot-discovery:nth-child(2) { border-right: 0; }
+  .riot-discovery:nth-child(n+3) { border-top: 4px solid var(--ink); }
+  .riot-discovery h3 { overflow-wrap: break-word; font-size: clamp(23px, 3.15vw, 35px); }
+}
+@media (min-width: 901px) and (max-width: 1180px) {
+  .riot-hero { grid-template-columns: minmax(0, 63fr) minmax(0, 37fr); }
+  .riot-hero-copy { width: 51%; }
+  .riot-hero h1 { font-size: clamp(60px, 6.35vw, 82px); }
+  .riot-hero-dog { left: 40%; width: 56%; }
+  .riot-alibis { padding-inline: 12px; }
+  .riot-alibis > div { width: 66%; }
+  .riot-alibis h2 { font-size: clamp(31px, 3.65vw, 42px); }
+  .riot-alibis p { font-size: 13px; }
+  .riot-alibis img { right: -8%; width: 62%; }
+}
+
 /* Responsive re-composition: avoid simply scaling the desktop collage. */
 @media (min-width: 1001px) {
   .riot-hero h1 { white-space: nowrap; }
@@ -382,7 +419,7 @@ body:has(.riot-home) .footer-bottom span:nth-child(2)::after {
   .riot-hero-copy { width: 53%; }
   .riot-hero h1 { font-size: clamp(58px, 6.6vw, 80px); }
   .riot-hero-dog { left: 39%; width: 54%; }
-  .riot-crown { left: 59%; }
+  .riot-crown { left: 42%; top: 3px; width: 59px; }
   .riot-scraps { display: none; }
   .riot-hero-stamp { display: none; }
   .riot-feature h2 { font-size: clamp(24px, 2.8vw, 34px); }
@@ -398,7 +435,7 @@ body:has(.riot-home) .footer-bottom span:nth-child(2)::after {
   .riot-hero-copy { width: 56%; }
   .riot-hero h1 { font-size: clamp(56px, 7.5vw, 72px); }
   .riot-alibis h2 { font-size: clamp(27px, 4vw, 35px); }
-  .riot-alibis img { width: 65%; }
+  .riot-alibis img { width: 61%; right: -3%; object-position: right bottom; }
   .riot-features { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .riot-feature:last-child { grid-column: 1 / -1; border-top: 3px solid var(--ink); }
   .riot-feature-nonsense .riot-feature-photo { width: 44%; object-position: center 20%; }
@@ -422,12 +459,12 @@ body:has(.riot-home) .footer-bottom span:nth-child(2)::after {
     top: 104px; left: 36%; width: 77%; height: 82%;
     object-fit: cover; object-position: center top;
   }
-  .riot-crown { top: 118px; left: 66%; width: 53px; }
+  .riot-crown { top: 101px; left: 51%; width: 50px; }
   .riot-hero-note { font-size: 8px; bottom: 8px; }
   .riot-alibis { border-left: 0; border-top: 4px solid var(--ink); min-height: 256px; }
   .riot-alibis > div { width: 60%; }
   .riot-alibis h2 { margin: 17px 0 11px; font-size: clamp(33px, 9vw, 47px); }
-  .riot-alibis img { height: 100%; right: -5%; width: 55%; }
+  .riot-alibis img { height: 100%; right: -4%; width: 57%; }
   .riot-features { display: block; }
   .riot-feature { min-height: 246px; border-right: 0; border-bottom: 4px solid var(--ink); }
   .riot-feature:last-child { border-top: 0; border-bottom: 0; }
@@ -455,7 +492,7 @@ body:has(.riot-home) .footer-bottom span:nth-child(2)::after {
   .riot-hero-copy { width: 68%; }
   .riot-hero h1 { font-size: 54px; }
   .riot-hero-dog { left: 33%; top: 126px; height: 78%; width: 84%; }
-  .riot-crown { left: 66%; top: 133px; }
+  .riot-crown { left: 48%; top: 112px; }
   .riot-feature { padding-inline: 12px; }
   .riot-feature p { font-size: 12px; }
   .riot-dog-photo { height: 166px; }
