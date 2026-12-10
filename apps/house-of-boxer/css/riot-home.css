@@ -502,3 +502,41 @@ body:has(.riot-home) .footer-bottom span:nth-child(2)::after {
 @media (prefers-reduced-motion: reduce) {
   .riot-home a, .riot-dog { transition: none; }
 }
+
+/* A looser, expressive collage for the homepage. */
+.riot-hero, .riot-hero-main { min-height: 480px; }
+.riot-hero-copy { padding-top: 55px; }
+.riot-hero h1 { margin-bottom: 30px; }
+.riot-hero-dog { object-fit: contain; object-position: center bottom; top: 0; height: 100%; }
+.riot-scraps { top: 8%; bottom: 12%; align-content: space-between; }
+.riot-scraps b:nth-child(2) { margin-left: 22px; }
+.riot-scraps b:nth-child(3) { margin-left: -18px; }
+.riot-alibis { padding-top: 46px; background: linear-gradient(145deg, #f63228 0%, #da191e 100%); }
+.riot-alibis::before { width: 80%; height: 85%; right: -10%; top: -5%; opacity: .15; transform: rotate(-10deg); }
+.riot-alibis > div { display: flex; flex-direction: column; align-items: flex-start; gap: 22px; }
+.riot-alibis h2, .riot-alibis p { margin: 0; }
+.riot-alibis img { width: 69%; height: 80%; right: -5%; filter: drop-shadow(-3px 2px 0 var(--cream)); }
+.riot-feature { padding-top: 32px; min-height: 285px; }
+.riot-feature h2 { transform: rotate(-3deg); transform-origin: left center; margin: 8px 0 20px; }
+.riot-feature-chronicles h2 { transform: rotate(3deg); }
+.riot-feature p { margin-bottom: 20px; }
+.riot-pack { padding-top: 28px; padding-bottom: 28px; }
+.riot-pack-heading { margin-bottom: 24px; }
+.riot-pack-heading h2 { transform: rotate(-1deg); transform-origin: left center; }
+.riot-dog-photo img { object-fit: contain; object-position: center bottom; filter: none; transform: none; clip-path: none; }
+.riot-dog-cookie .riot-dog-photo img { background: transparent; object-position: center bottom; }
+.riot-traits { display: flex; flex-wrap: wrap; gap: 5px; padding: 10px 2px 5px; }
+.riot-traits span { display: inline-flex; align-items: center; justify-content: center; border: 2px solid var(--ink); border-radius: 50%; padding: 5px 8px; font: 800 11px/1 Arial,sans-serif; transform: rotate(-4deg); }
+.riot-traits span:nth-child(2) { background: var(--yellow); transform: rotate(4deg); }
+.riot-traits span:nth-child(3) { background: var(--red); color: white; }
+@media (max-width: 900px) { .riot-hero, .riot-hero-main { min-height: 390px; } .riot-alibis > div { gap: 18px; } }
+@media (max-width: 650px) {
+  .riot-hero { min-height: 0; }
+  .riot-hero-main { min-height: 480px; }
+  .riot-hero-copy { padding-top: 32px; }
+  .riot-hero-dog { top: 120px; height: 75%; }
+  .riot-alibis { min-height: 300px; padding: 28px 16px; }
+  .riot-alibis h2 { margin: 0; }
+  .riot-alibis img { height: 75%; width: 66%; }
+  .riot-feature { min-height: 270px; }
+}
