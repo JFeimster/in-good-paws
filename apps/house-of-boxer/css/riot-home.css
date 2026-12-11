@@ -29,6 +29,7 @@
 .riot-home a { position: relative; z-index: 4; }
 .riot-home a:hover { text-decoration: none; }
 .riot-home a:focus-visible { outline: 3px dashed var(--red); outline-offset: 4px; }
+.ui-arrow { display: inline-block; width: .85em; height: .85em; margin-inline-start: .12em; vertical-align: -.08em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 .riot-kicker {
   display: inline-block; font: 900 10px/1.25 Arial, sans-serif;
   letter-spacing: .15em; text-transform: uppercase;
@@ -590,13 +591,19 @@ body:has(.riot-home) .footer-bottom span:nth-child(2)::after {
 .riot-dog-sticker { border-radius: 0; background: transparent; border: 0; box-shadow: none; color: var(--ink); text-shadow: 2px 2px var(--cream); }
 .riot-traits span { border-radius: 999px; }
 @media (min-width: 1250px) {
-  .riot-pack { display: grid; grid-template-columns: minmax(190px, 22%) minmax(0, 1fr); gap: 16px; align-items: stretch; }
+  .riot-pack { display: grid; grid-template-columns: minmax(300px, 26%) minmax(0, 1fr); gap: 16px; align-items: stretch; }
   .riot-pack-heading { display: block; min-width: 0; margin: 0; }
-  .riot-pack-heading h2 { font-family: Impact, 'Arial Black', sans-serif; font-size: clamp(34px,3.2vw,52px); line-height: .9; overflow-wrap: anywhere; transform: rotate(-1deg); }
-  .riot-pack-heading p { max-width: 230px; font-size: 14px; }
+  .riot-pack-heading h2 { max-width: 100%; font-family: Impact, 'Arial Black', sans-serif; font-size: clamp(30px,2.5vw,38px); line-height: .92; overflow-wrap: normal; transform: rotate(-1deg); }
+  .riot-pack-heading em { display: block; }
+  .riot-pack-heading p { max-width: 285px; font-size: 14px; }
   .riot-pack-grid { align-items: stretch; }
   .riot-dog h3 { font-size: clamp(25px, 2.3vw, 38px); }
   .riot-traits span { padding: 4px; font-size: 10px; }
+}
+@media (min-width: 901px) {
+  .riot-alibis > div { width: 72%; gap: 20px; }
+  .riot-alibis h2 { max-width: 100%; font-size: clamp(31px, 2.65vw, 38px); line-height: .96; white-space: nowrap; transform: rotate(-2deg); }
+  .riot-alibis p { max-width: 220px; }
 }
 @media (max-width: 900px) {
   .riot-hero h1 { font-size: clamp(54px, 7.5vw, 75px); }

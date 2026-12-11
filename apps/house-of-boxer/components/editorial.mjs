@@ -2,7 +2,7 @@ import {imageCard,videoCard} from '../../../shared/components/galleries/media.mj
 import { escapeHtml as e, safeHttpUrl } from '../../../shared/utilities/public-content.mjs';
 import { dogs, media, portrait, dogRoute, storyRoute, route, base, isIllustrative, relatedStories } from '../templates/content.mjs';
 
-export const arrow = '<span aria-hidden="true">↗</span>';
+export const arrow = '<svg class="ui-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M5 11 11 5M5 5h6v6"/></svg>';
 export const crown = '<svg viewBox="0 0 100 75" fill="none" aria-hidden="true"><path d="M13 58 7 18l26 21L48 5l18 31 26-22-8 44ZM16 69l64-1" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg>';
 export const paw = '<svg viewBox="0 0 64 64" aria-hidden="true" fill="currentColor"><ellipse cx="13" cy="24" rx="7" ry="10" transform="rotate(-25 13 24)"/><ellipse cx="27" cy="15" rx="7" ry="10"/><ellipse cx="43" cy="16" rx="7" ry="10"/><ellipse cx="55" cy="28" rx="7" ry="10" transform="rotate(25 55 28)"/><path d="M18 40c7-14 18-14 27 0 15 18 0 22-11 16-13 7-30 2-16-16Z"/></svg>';
 
