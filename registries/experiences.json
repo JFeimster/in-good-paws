@@ -1,0 +1,175 @@
+[
+  {
+    "id": "experience-the-dogfather-files",
+    "slug": "the-dogfather-files",
+    "name": "The Dogfather Files",
+    "propertyIds": [
+      "property-house-of-boxer"
+    ],
+    "purpose": "Humorous canine dossiers",
+    "status": "planned"
+  },
+  {
+    "id": "experience-the-usual-mutts",
+    "slug": "the-usual-mutts",
+    "name": "The Usual Mutts",
+    "propertyIds": [
+      "property-house-of-boxer"
+    ],
+    "purpose": "Humor and canine mischief",
+    "status": "implemented",
+    "route": "/house-of-boxer/nonsense/#usual-mutts"
+  },
+  {
+    "id": "experience-hall-of-nonsense",
+    "slug": "hall-of-nonsense",
+    "name": "Hall of Nonsense",
+    "propertyIds": [
+      "property-house-of-boxer"
+    ],
+    "purpose": "Funny media and adventures",
+    "status": "implemented",
+    "route": "/house-of-boxer/nonsense/"
+  },
+  {
+    "id": "experience-urban-pack",
+    "slug": "urban-pack",
+    "name": "Urban Pack",
+    "propertyIds": [
+      "property-house-of-boxer",
+      "property-goodest-company"
+    ],
+    "purpose": "Photography and creative social content",
+    "status": "planned"
+  },
+  {
+    "id": "experience-all-the-good-dogs",
+    "slug": "all-the-good-dogs",
+    "name": "All the Good Dogs",
+    "propertyIds": [
+      "property-goodest-company"
+    ],
+    "purpose": "Public dog directory",
+    "status": "planned"
+  },
+  {
+    "id": "experience-the-forever-pack",
+    "slug": "the-forever-pack",
+    "name": "The Forever Pack",
+    "propertyIds": [
+      "property-memento-canis"
+    ],
+    "purpose": "Memorial collection",
+    "status": "planned"
+  },
+  {
+    "id": "experience-the-hound-map",
+    "slug": "the-hound-map",
+    "name": "The Hound Map",
+    "propertyIds": [
+      "property-neighborhood-hound"
+    ],
+    "purpose": "Dog-friendly location discovery",
+    "status": "planned"
+  },
+  {
+    "id": "experience-road-dog-chronicles",
+    "slug": "road-dog-chronicles",
+    "name": "Road Dog Chronicles",
+    "propertyIds": [
+      "property-neighborhood-hound"
+    ],
+    "purpose": "Travel and adventure",
+    "status": "planned"
+  },
+  {
+    "id": "experience-the-boxer-room",
+    "slug": "the-boxer-room",
+    "name": "The Boxer Room",
+    "propertyIds": [
+      "property-barkhaus"
+    ],
+    "purpose": "Boxer community",
+    "status": "planned"
+  },
+  {
+    "id": "experience-the-watering-bowl",
+    "slug": "the-watering-bowl",
+    "name": "The Watering Bowl",
+    "propertyIds": [
+      "property-barkhaus"
+    ],
+    "purpose": "General discussions",
+    "status": "planned"
+  },
+  {
+    "id": "experience-the-good-dog-studio",
+    "slug": "the-good-dog-studio",
+    "name": "The Good Dog Studio",
+    "propertyIds": [
+      "property-slobber-society"
+    ],
+    "purpose": "Creative tools and keepsakes",
+    "status": "planned"
+  },
+  {
+    "id": "experience-memory-vault",
+    "slug": "memory-vault",
+    "name": "Memory Vault",
+    "propertyIds": [
+      "property-slobber-society"
+    ],
+    "purpose": "Private archives",
+    "status": "planned"
+  },
+  {
+    "id": "experience-the-dogs-that-made-me",
+    "slug": "the-dogs-that-made-me",
+    "name": "The Dogs That Made Me",
+    "propertyIds": [
+      "property-leash-library"
+    ],
+    "purpose": "Personal essays",
+    "status": "planned"
+  },
+  {
+    "id": "experience-four-legged-philosophers",
+    "slug": "four-legged-philosophers",
+    "name": "Four-Legged Philosophers",
+    "propertyIds": [
+      "property-leash-library"
+    ],
+    "purpose": "Philosophical writing",
+    "status": "planned"
+  },
+  {
+    "id": "experience-canine-almanac",
+    "slug": "canine-almanac",
+    "name": "Canine Almanac",
+    "propertyIds": [
+      "property-good-dog-gazette"
+    ],
+    "purpose": "Seasonal editorial editions",
+    "status": "planned"
+  },
+  {
+    "id": "experience-paws-and-provisions",
+    "slug": "paws-and-provisions",
+    "name": "Paws & Provisions",
+    "propertyIds": [
+      "property-good-dog-gazette"
+    ],
+    "purpose": "Lifestyle editorial",
+    "status": "planned"
+  },
+  {
+    "id": "experience-pack-command-center",
+    "slug": "pack-command-center",
+    "name": "Pack Command Center",
+    "propertyIds": [
+      "property-pack-ops"
+    ],
+    "purpose": "Future member workspace",
+    "status": "planned"
+  }
+]

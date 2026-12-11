@@ -1,0 +1,13 @@
+{
+  "dogId": "dog-brutus",
+  "dogName": "Brutus",
+  "sources": [
+    {
+      "type": "photo-album",
+      "provider": "Google Photos",
+      "title": "Brutus the Boxer",
+      "url": "https://photos.app.goo.gl/TyJ8WFJ5XHEKSpSu5",
+      "importStatus": "pending"
+    }
+  ]
+}

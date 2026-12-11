@@ -1,0 +1,255 @@
+[
+  {
+    "id": "theme-01",
+    "name": "Noble Beasts",
+    "slug": "noble-beasts",
+    "designDirection": "Heritage Editorial",
+    "referenceImage": "design-concepts/in-good-paws-01-noble-beasts.png",
+    "preferredReference": "design-concepts/in-good-paws-01-noble-beasts.png",
+    "associatedPropertyIds": [
+      "property-portal",
+      "property-house-of-boxer",
+      "property-slobber-society"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "theme-02",
+    "name": "Canine Riot",
+    "slug": "canine-riot",
+    "designDirection": "Neo-Brutalist Jester",
+    "referenceImage": "design-concepts/in-good-paws-02-canine-riot.png",
+    "preferredReference": "design-concepts/in-good-paws-02-canine-riot.png",
+    "associatedPropertyIds": [
+      "property-house-of-boxer"
+    ],
+    "status": "implemented"
+  },
+  {
+    "id": "theme-03",
+    "name": "Memento Canis",
+    "slug": "memento-canis",
+    "designDirection": "Cinematic Editorial",
+    "referenceImage": "design-concepts/in-good-paws-03-memento-canis.png",
+    "preferredReference": "design-concepts/in-good-paws-03-memento-canis.png",
+    "associatedPropertyIds": [
+      "property-memento-canis",
+      "property-leash-library"
+    ],
+    "status": "prototype"
+  },
+  {
+    "id": "theme-04",
+    "name": "Pack Collective",
+    "slug": "pack-collective",
+    "designDirection": "Community Platform",
+    "referenceImage": "design-concepts/in-good-paws-04-pack-collective.png",
+    "preferredReference": "design-concepts/in-good-paws-04-pack-collective.png",
+    "associatedPropertyIds": [
+      "property-portal"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "theme-05",
+    "name": "Evergreen Estate",
+    "slug": "evergreen-estate",
+    "designDirection": "Botanical Heritage",
+    "referenceImage": "design-concepts/in-good-paws-05-evergreen-estate.png",
+    "preferredReference": "design-concepts/in-good-paws-05-evergreen-estate.png",
+    "associatedPropertyIds": [
+      "property-portal",
+      "property-memento-canis"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "theme-06",
+    "name": "Good Dog Gazette",
+    "slug": "good-dog-gazette",
+    "designDirection": "Retro Americana",
+    "referenceImage": "design-concepts/in-good-paws-06-good-dog-gazette.png",
+    "preferredReference": "design-concepts/in-good-paws-06-good-dog-gazette.png",
+    "associatedPropertyIds": [
+      "property-neighborhood-hound",
+      "property-good-dog-gazette"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "theme-07",
+    "name": "Pack Field Notes",
+    "slug": "pack-field-notes",
+    "designDirection": "Analog Scrapbook",
+    "referenceImage": "design-concepts/in-good-paws-07-pack-field-notes.png",
+    "preferredReference": "design-concepts/in-good-paws-07-pack-field-notes.png",
+    "associatedPropertyIds": [
+      "property-memento-canis",
+      "property-good-dog-gazette"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "theme-08",
+    "name": "Velvet Leash Society",
+    "slug": "velvet-leash-society",
+    "designDirection": "Dark Luxury",
+    "referenceImage": "design-concepts/in-good-paws-08-velvet-leash-society.png",
+    "preferredReference": "design-concepts/in-good-paws-08-velvet-leash-society.png",
+    "associatedPropertyIds": [
+      "property-slobber-society"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "theme-09",
+    "name": "Canine Almanac",
+    "slug": "canine-almanac",
+    "designDirection": "Seasonal Editorial",
+    "referenceImage": "design-concepts/in-good-paws-09-canine-almanac.png",
+    "preferredReference": "design-concepts/in-good-paws-09-canine-almanac.png",
+    "associatedPropertyIds": [
+      "property-leash-library",
+      "property-good-dog-gazette"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "theme-10",
+    "name": "Barkhaus",
+    "slug": "barkhaus",
+    "designDirection": "Art Deco Social Club",
+    "referenceImage": "design-concepts/in-good-paws-10-barkhaus.png",
+    "preferredReference": "design-concepts/in-good-paws-10-barkhaus.png",
+    "associatedPropertyIds": [
+      "property-barkhaus",
+      "property-slobber-society"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "theme-11",
+    "name": "Paws & Provisions",
+    "slug": "paws-and-provisions",
+    "designDirection": "Rustic Lifestyle",
+    "referenceImage": "design-concepts/in-good-paws-11-paws-and-provisions.png",
+    "preferredReference": "design-concepts/in-good-paws-11-paws-and-provisions.png",
+    "associatedPropertyIds": [
+      "property-good-dog-gazette"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "theme-12",
+    "name": "Leash Library",
+    "slug": "leash-library",
+    "designDirection": "Dark Academia",
+    "referenceImage": "design-concepts/in-good-paws-12-leash-library.png",
+    "preferredReference": "design-concepts/in-good-paws-12-leash-library.png",
+    "associatedPropertyIds": [
+      "property-leash-library"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "theme-13",
+    "name": "Canine Cosmos",
+    "slug": "canine-cosmos",
+    "designDirection": "Cosmic Surrealism",
+    "referenceImage": "design-concepts/in-good-paws-13-canine-cosmos.png",
+    "preferredReference": "design-concepts/in-good-paws-13-canine-cosmos.png",
+    "associatedPropertyIds": [
+      "property-memento-canis"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "theme-14",
+    "name": "Neighborhood Hound",
+    "slug": "neighborhood-hound",
+    "designDirection": "Community Discovery",
+    "referenceImage": "design-concepts/in-good-paws-14-neighborhood-hound.png",
+    "preferredReference": "design-concepts/in-good-paws-14-neighborhood-hound.png",
+    "associatedPropertyIds": [
+      "property-neighborhood-hound"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "theme-15",
+    "name": "Dogfather Files",
+    "slug": "dogfather-files",
+    "designDirection": "Noir Detective",
+    "referenceImage": "design-concepts/in-good-paws-15-dogfather-files.png",
+    "preferredReference": "design-concepts/in-good-paws-15-dogfather-files.png",
+    "associatedPropertyIds": [
+      "property-house-of-boxer"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "theme-16",
+    "name": "Urban Pack",
+    "slug": "urban-pack",
+    "designDirection": "Street Art & Graffiti",
+    "referenceImage": "design-concepts/in-good-paws-16-urban-pack.png",
+    "preferredReference": "design-concepts/in-good-paws-16-urban-pack.png",
+    "associatedPropertyIds": [
+      "property-house-of-boxer",
+      "property-goodest-company",
+      "property-barkhaus"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "theme-17",
+    "name": "Road Dog Chronicles",
+    "slug": "road-dog-chronicles",
+    "designDirection": "Travel & Adventure",
+    "referenceImage": "design-concepts/in-good-paws-17-road-dog-chronicles.png",
+    "preferredReference": "design-concepts/in-good-paws-17-road-dog-chronicles.png",
+    "associatedPropertyIds": [
+      "property-neighborhood-hound"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "theme-18",
+    "name": "Pack Ops",
+    "slug": "pack-ops",
+    "designDirection": "Tactical Operator",
+    "referenceImage": "design-concepts/in-good-paws-18-pack-ops.png",
+    "preferredReference": "design-concepts/in-good-paws-18-pack-ops.png",
+    "associatedPropertyIds": [
+      "property-house-of-boxer",
+      "property-slobber-society",
+      "property-pack-ops"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "theme-19",
+    "name": "Canine Carnival",
+    "slug": "canine-carnival",
+    "designDirection": "Vintage Circus & Jester",
+    "referenceImage": "design-concepts/in-good-paws-19-canine-carnival.png",
+    "preferredReference": "design-concepts/in-good-paws-19-canine-carnival.png",
+    "associatedPropertyIds": [
+      "property-goodest-company",
+      "property-barkhaus"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "theme-20",
+    "name": "Goodest Company",
+    "slug": "goodest-company",
+    "designDirection": "Modern Community Editorial",
+    "referenceImage": "design-concepts/in-good-paws-20-goodest-company.png",
+    "preferredReference": "design-concepts/in-good-paws-20-goodest-company.png",
+    "associatedPropertyIds": [
+      "property-goodest-company"
+    ],
+    "status": "planned"
+  }
+]

@@ -1,0 +1,1214 @@
+[
+  {
+    "id": "media-concept-hercules",
+    "type": "image",
+    "path": "/shared/assets/editorial/memento-canis/concept-portrait-hercules.webp",
+    "alt": "Illustrative concept portrait for Hercules",
+    "caption": "Illustrative concept portrait; not an authentic photograph.",
+    "provenance": "generated concept imagery from original homepage",
+    "dogIds": [
+      "dog-hercules"
+    ],
+    "storyIds": [],
+    "collectionIds": [],
+    "visibility": "public"
+  },
+  {
+    "id": "media-concept-ginger",
+    "type": "image",
+    "path": "/shared/assets/editorial/memento-canis/concept-portrait-ginger.webp",
+    "alt": "Illustrative concept portrait for Ginger",
+    "caption": "Illustrative concept portrait; not an authentic photograph.",
+    "provenance": "generated concept imagery from original homepage",
+    "dogIds": [
+      "dog-ginger"
+    ],
+    "storyIds": [],
+    "collectionIds": [],
+    "visibility": "public"
+  },
+  {
+    "id": "media-concept-brutus",
+    "type": "image",
+    "path": "/shared/assets/editorial/memento-canis/concept-portrait-brutus.webp",
+    "alt": "Illustrative concept portrait for Brutus",
+    "caption": "Illustrative concept portrait; not an authentic photograph.",
+    "provenance": "generated concept imagery from original homepage",
+    "dogIds": [
+      "dog-brutus"
+    ],
+    "storyIds": [],
+    "collectionIds": [],
+    "visibility": "public"
+  },
+  {
+    "id": "media-concept-coco",
+    "type": "image",
+    "path": "/shared/assets/editorial/memento-canis/concept-portrait-coco.webp",
+    "alt": "Illustrative concept portrait for Coco",
+    "caption": "Illustrative concept portrait; not an authentic photograph.",
+    "provenance": "generated concept imagery from original homepage",
+    "dogIds": [
+      "dog-coco"
+    ],
+    "storyIds": [],
+    "collectionIds": [],
+    "visibility": "public"
+  },
+  {
+    "id": "media-house-of-boxer-editorial-hero",
+    "type": "image",
+    "kind": "illustration",
+    "path": "/shared/assets/editorial/house-of-boxer/editorial-boxer.png",
+    "alt": "Generic illustrative boxer with a joyful expression",
+    "caption": "Generated editorial illustration; not a photograph of a family dog.",
+    "provenance": "Generated with built-in imagegen for House of Boxer",
+    "visibility": "public",
+    "propertyIds": [
+      "property-house-of-boxer"
+    ],
+    "dogIds": [],
+    "storyIds": [],
+    "collectionIds": []
+  },
+  {
+    "id": "media-owner-hercules-2024-02-21-alexandria-va-regal-portrait",
+    "type": "image",
+    "kind": "owner-supplied-photograph",
+    "path": "/shared/assets/dogs/hercules/hercules-2024-02-21-alexandria-va-regal-portrait.webp",
+    "alt": "Hercules, a fawn Boxer with a white chest, sitting upright with a serious expression.",
+    "caption": "The Distinguished Gentleman",
+    "editorialTitle": "The Distinguished Gentleman",
+    "originalCaption": null,
+    "date": "2024-02-21",
+    "dateMeaning": "owner-supplied capture date",
+    "localTime": "14:19",
+    "location": "Alexandria, VA",
+    "provenance": "Owner-supplied in conversation",
+    "sourcePath": "imports/photographs/hercules/hercules-2024-02-21-alexandria-va-regal-portrait.png",
+    "sourceSha256": "03e296c7a7b60f1d22faa69c0b6ed45f09ea4372d5607caa036e1fd24efc2a97",
+    "packageSha256": "3880b9052a89c06477dcf4c65b79814026281b9a7548ca257abf384adf22b2fa",
+    "dogIds": [
+      "dog-hercules"
+    ],
+    "storyIds": [],
+    "collectionIds": [],
+    "visibility": "public",
+    "publicationScope": "owner-approved website inclusion",
+    "primaryPortrait": true,
+    "tags": [
+      "portrait",
+      "everyday-life"
+    ],
+    "recommendedPlacements": [
+      "profile hero and directory cards in both properties",
+      "House of Boxer character card",
+      "Noble Beasts portrait",
+      "Dogfather Files dossier",
+      "Pack Ops operative profile"
+    ],
+    "width": 427,
+    "height": 731
+  },
+  {
+    "id": "media-owner-ginger-2023-10-03-alexandria-va-skulls-and-roses-portrait",
+    "type": "image",
+    "kind": "owner-supplied-photograph",
+    "path": "/shared/assets/dogs/ginger/ginger-2023-10-03-alexandria-va-skulls-and-roses-portrait.webp",
+    "alt": "Ginger, a fawn Boxer with a white chest, sitting with a skulls-and-red-roses bandanna.",
+    "caption": "Skulls & Roses",
+    "editorialTitle": "Skulls & Roses",
+    "originalCaption": null,
+    "date": "2023-10-03",
+    "dateMeaning": "owner-supplied capture date",
+    "localTime": "23:51",
+    "location": "Alexandria, VA",
+    "provenance": "Owner-supplied in conversation",
+    "sourcePath": "imports/photographs/ginger/ginger-2023-10-03-alexandria-va-skulls-and-roses-portrait.png",
+    "sourceSha256": "fca7f1572d8b67796f28ee13b55fad6b1db272a5dc34523e675d1744eef3947e",
+    "packageSha256": "a0d9eab4ba9bfef562dc2da0badb7bb56c188624f4dd16c2cd20e9371c509bba",
+    "dogIds": [
+      "dog-ginger"
+    ],
+    "storyIds": [],
+    "collectionIds": [],
+    "visibility": "public",
+    "publicationScope": "owner-approved website inclusion",
+    "primaryPortrait": true,
+    "tags": [
+      "portrait",
+      "bandanna",
+      "remembrance"
+    ],
+    "recommendedPlacements": [
+      "profile hero and directory cards in both properties",
+      "Memento Canis remembrance lead portrait",
+      "House of Boxer character card and legacy feature",
+      "Noble Beasts portrait",
+      "Dogfather Files dossier",
+      "Urban Pack art direction"
+    ],
+    "width": 630,
+    "height": 731
+  },
+  {
+    "id": "media-owner-coco-2019-09-06-vienna-va-staring-contest",
+    "type": "image",
+    "kind": "owner-supplied-photograph",
+    "path": "/shared/assets/dogs/coco/coco-2019-09-06-vienna-va-staring-contest.webp",
+    "alt": "Coco, a white Boxer wearing a pink collar, looking directly at the camera.",
+    "caption": "Shhhh! We’re having a staring contest... and I’m losing badly. 👀",
+    "editorialTitle": "The Staring Contest",
+    "originalCaption": "Shhhh! We’re having a staring contest... and I’m losing badly. 👀",
+    "date": "2019-09-06",
+    "dateMeaning": "owner-supplied capture date",
+    "localTime": "12:15",
+    "location": "Vienna, VA",
+    "provenance": "Owner-supplied in conversation",
+    "sourcePath": "imports/photographs/coco/coco-2019-09-06-vienna-va-staring-contest.png",
+    "sourceSha256": "a7b6095e5e94b58b89b864563cebc094dfc488366f7b14ff14b5e6f316437c3c",
+    "packageSha256": "cde38ad7f0dfa29382398e9e4bb119468507fd376112c79757918bf5b663099b",
+    "dogIds": [
+      "dog-coco"
+    ],
+    "storyIds": [],
+    "collectionIds": [],
+    "visibility": "public",
+    "publicationScope": "owner-approved website inclusion",
+    "primaryPortrait": true,
+    "tags": [
+      "portrait",
+      "everyday-life",
+      "humor"
+    ],
+    "recommendedPlacements": [
+      "profile hero and directory cards in both properties",
+      "House of Boxer character card",
+      "Hall of Nonsense",
+      "Noble Beasts portrait",
+      "Dogfather Files dossier"
+    ],
+    "width": 548,
+    "height": 731
+  },
+  {
+    "id": "media-owner-brutus-2020-03-28-statesville-nc-portrait",
+    "type": "image",
+    "kind": "owner-supplied-photograph",
+    "path": "/shared/assets/dogs/brutus/brutus-2020-03-28-statesville-nc-portrait.webp",
+    "alt": "Brutus, a brindle Boxer with a white chest, sitting on a patterned rug with his tongue out.",
+    "caption": "Brutus — March 2020",
+    "editorialTitle": "Brutus — March 2020",
+    "originalCaption": null,
+    "date": "2020-03-28",
+    "dateMeaning": "owner-supplied capture date",
+    "localTime": "16:53",
+    "location": "Statesville, NC",
+    "provenance": "Owner-supplied in conversation",
+    "sourcePath": "imports/photographs/brutus/brutus-2020-03-28-statesville-nc-happy-portrait.png",
+    "sourceSha256": "a34fc12103f2757fb88280e3fc327ba44bae6dd93b07a60ba2ea5b39826b1c17",
+    "packageSha256": "f87770c9c36c6cefa870f89ff439947d98b63573416e6bee60011aabea2ed1b7",
+    "dogIds": [
+      "dog-brutus"
+    ],
+    "storyIds": [],
+    "collectionIds": [],
+    "visibility": "public",
+    "publicationScope": "owner-approved website inclusion",
+    "primaryPortrait": true,
+    "tags": [
+      "portrait",
+      "everyday-life"
+    ],
+    "recommendedPlacements": [
+      "profile hero and directory cards in both properties",
+      "Memento Canis legacy and remembrance where eligible",
+      "House of Boxer character card",
+      "Noble Beasts portrait",
+      "Dogfather Files dossier"
+    ],
+    "width": 548,
+    "height": 731
+  },
+  {
+    "id": "media-owner-cookie-2010-05-10-happy-portrait",
+    "type": "image",
+    "kind": "owner-supplied-photograph",
+    "path": "/shared/assets/dogs/cookie/cookie-2010-05-10-happy-portrait.webp",
+    "alt": "Cookie, a fawn and white Boxer with floppy ears and a wide open-mouthed expression.",
+    "caption": "The Cookie Grin",
+    "editorialTitle": "The Cookie Grin",
+    "originalCaption": null,
+    "date": "2010-05-10",
+    "dateMeaning": "owner-supplied capture date",
+    "localTime": "17:56",
+    "location": null,
+    "provenance": "Owner-supplied in conversation",
+    "sourcePath": "imports/photographs/cookie/cookie-2010-05-10-happy-portrait.png",
+    "sourceSha256": "a54c3edef9c57e155c3b39203d6924cecf8fe048fab8ad383410cad9ce01fb40",
+    "packageSha256": "1ebbabd8e4c60c3b824ece386d8cbaac5a19753aee3d8732562da83baf96a261",
+    "dogIds": [
+      "dog-cookie"
+    ],
+    "storyIds": [],
+    "collectionIds": [],
+    "visibility": "public",
+    "publicationScope": "owner-approved website inclusion",
+    "primaryPortrait": true,
+    "tags": [
+      "portrait",
+      "family-memories"
+    ],
+    "recommendedPlacements": [
+      "replace missing portrait in both properties",
+      "House of Boxer character card",
+      "Noble Beasts portrait",
+      "family archive"
+    ],
+    "width": 720,
+    "height": 540
+  },
+  {
+    "id": "media-owner-ginger-2020-03-28-statesville-nc-bone-to-pick",
+    "type": "image",
+    "kind": "owner-supplied-photograph",
+    "path": "/shared/assets/dogs/ginger/ginger-2020-03-28-statesville-nc-bone-to-pick.webp",
+    "alt": "Ginger lying on a patterned rug holding a chew stick between her paws.",
+    "caption": "#GingerTheBoxer has a bone to pick with you. 🦴",
+    "editorialTitle": "A Bone to Pick",
+    "originalCaption": "#GingerTheBoxer has a bone to pick with you. 🦴",
+    "date": "2020-03-28",
+    "dateMeaning": "owner-supplied capture date",
+    "localTime": "13:50",
+    "location": "Statesville, NC",
+    "provenance": "Owner-supplied in conversation",
+    "sourcePath": "imports/photographs/ginger/ginger-2020-03-28-statesville-nc-bone-to-pick.png",
+    "sourceSha256": "04b63ef6a18d58f45fba6a3728db06fb94e5d5e94e64030fe12a7f4a084490ed",
+    "packageSha256": "4423d68e0ee0d2fac51ef00938e0f6573a239069ee6f4c020dd3cc38e538ca8e",
+    "dogIds": [
+      "dog-ginger"
+    ],
+    "storyIds": [],
+    "collectionIds": [],
+    "visibility": "public",
+    "publicationScope": "owner-approved website inclusion",
+    "primaryPortrait": false,
+    "tags": [
+      "everyday-life",
+      "humor"
+    ],
+    "recommendedPlacements": [
+      "Ginger gallery in both properties",
+      "House of Boxer Hall of Nonsense",
+      "The Usual Mutts",
+      "future Dogfather Files humor collection"
+    ],
+    "width": 548,
+    "height": 731
+  },
+  {
+    "id": "media-owner-ginger-2017-03-25-family-announcement-facebook",
+    "type": "image",
+    "kind": "archival-social-post-screenshot",
+    "path": "/shared/assets/dogs/ginger/ginger-2017-03-25-family-announcement-facebook.webp",
+    "alt": "Archived Facebook post introducing Ginger, with three photographs of her as a puppy beside Easter decorations.",
+    "caption": "Friends, meet Ginger. She's the newest member of the Feimster family.",
+    "editorialTitle": "Meet Ginger",
+    "originalCaption": "Friends, meet Ginger. She's the newest member of the Feimster family.",
+    "date": "2017-03-25",
+    "dateMeaning": "Facebook post date (capture date not established)",
+    "localTime": null,
+    "location": null,
+    "provenance": "Owner-supplied in conversation",
+    "sourcePath": "imports/photographs/ginger/ginger-2017-03-25-family-announcement-facebook.png",
+    "sourceSha256": "b5841594d16949bf8d7c5ee3435981fbaf32ea8e336f207763e1fe35765a3b27",
+    "packageSha256": "b5841594d16949bf8d7c5ee3435981fbaf32ea8e336f207763e1fe35765a3b27",
+    "dogIds": [
+      "dog-ginger"
+    ],
+    "storyIds": [],
+    "collectionIds": [],
+    "visibility": "public",
+    "publicationScope": "owner-approved website inclusion",
+    "primaryPortrait": false,
+    "tags": [
+      "puppy",
+      "family-history",
+      "archival-screenshot"
+    ],
+    "recommendedPlacements": [
+      "Ginger life timeline",
+      "House of Boxer pack history",
+      "Memento Canis remembrance gallery",
+      "The Dogs That Made Me editorial context"
+    ],
+    "width": 540,
+    "height": 610
+  },
+  {
+    "id": "media-owner-ginger-2017-03-25-coming-home-facebook",
+    "type": "image",
+    "kind": "archival-social-post-screenshot",
+    "path": "/shared/assets/dogs/ginger/ginger-2017-03-25-coming-home-facebook.webp",
+    "alt": "Archived Facebook post showing two family members holding Ginger as a puppy.",
+    "caption": "Happy family. 😁 Now time for Ginger to go home and meet Brutus. 🐶",
+    "editorialTitle": "Coming Home",
+    "originalCaption": "Happy family. 😁 Now time for Ginger to go home and meet Brutus. 🐶",
+    "date": "2017-03-25",
+    "dateMeaning": "Facebook post date (capture date not established)",
+    "localTime": null,
+    "location": null,
+    "provenance": "Owner-supplied in conversation",
+    "sourcePath": "imports/photographs/ginger/ginger-2017-03-25-coming-home-facebook.png",
+    "sourceSha256": "e7560ecc766ad1a7af4af6ca00ba542f94a2a7b0aa5dae537fae91d8a0c0286a",
+    "packageSha256": "e7560ecc766ad1a7af4af6ca00ba542f94a2a7b0aa5dae537fae91d8a0c0286a",
+    "dogIds": [
+      "dog-ginger"
+    ],
+    "storyIds": [],
+    "collectionIds": [],
+    "visibility": "public",
+    "publicationScope": "owner-approved website inclusion",
+    "primaryPortrait": false,
+    "tags": [
+      "family-history",
+      "homecoming",
+      "archival-screenshot"
+    ],
+    "recommendedPlacements": [
+      "Ginger life timeline",
+      "House of Boxer pack history",
+      "Memento Canis remembrance gallery",
+      "family legacy"
+    ],
+    "width": 615,
+    "height": 580
+  },
+  {
+    "id": "media-owner-ginger-reading-together-on-the-couch",
+    "type": "image",
+    "kind": "owner-supplied-photograph",
+    "path": "/shared/assets/dogs/ginger/ginger-reading-together-on-the-couch.webp",
+    "alt": "Ginger sitting on a couch facing a person reading a book.",
+    "caption": "A Life Shared",
+    "editorialTitle": "A Life Shared",
+    "originalCaption": null,
+    "date": null,
+    "dateMeaning": "unknown",
+    "localTime": null,
+    "location": null,
+    "provenance": "Owner-supplied in conversation",
+    "sourcePath": "imports/photographs/ginger/ginger-reading-together-on-the-couch.png",
+    "sourceSha256": "1ff91e91134a1793d761d36a0a5e95670f0482ea2f54c5d16ec330bb72dd52e7",
+    "packageSha256": "1ff91e91134a1793d761d36a0a5e95670f0482ea2f54c5d16ec330bb72dd52e7",
+    "dogIds": [
+      "dog-ginger"
+    ],
+    "storyIds": [],
+    "collectionIds": [],
+    "visibility": "public",
+    "publicationScope": "owner-approved website inclusion",
+    "primaryPortrait": false,
+    "tags": [
+      "companionship",
+      "everyday-life",
+      "family-memories"
+    ],
+    "recommendedPlacements": [
+      "Ginger gallery in both properties",
+      "Memento Canis featured companionship image",
+      "The Dogs That Made Me editorial feature",
+      "House of Boxer family stories",
+      "future Leash Library feature"
+    ],
+    "width": 975,
+    "height": 731
+  },
+  {
+    "id": "media-youtube-FP3eRxct4Hw",
+    "type": "video",
+    "provider": "youtube",
+    "videoId": "FP3eRxct4Hw",
+    "sourceUrl": "https://youtube.com/shorts/FP3eRxct4Hw",
+    "watchUrl": "https://www.youtube.com/watch?v=FP3eRxct4Hw",
+    "kind": "tribute-film",
+    "title": "I Lost A Friend Today: Tribute To A Dog",
+    "description": "I lost a special friend today; the kind you can’t replace. The type of friend who if you were half as good as the person they believe you to be, you’d be twice the person you are… that kind of friend. This day has haunted my mind for quite some time, and today it has become a reality.\n\nIf anyone would like to know what the hardest part of owning a dog is, I can with complete conviction report it’s \"the goodbye.”",
+    "thumbnailUrl": "https://i.ytimg.com/vi/FP3eRxct4Hw/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4Ac4FgALQBYoCDAgAEAEYciBBKEAwDw==&rs=AOn4CLBCNKossz7OMohifyU1nUmj7O_2hA",
+    "publicationDate": "2020-10-12T21:24:07-07:00",
+    "durationSeconds": 60,
+    "orientation": "square",
+    "aspectRatio": "1 / 1",
+    "channel": {
+      "id": "UCOdWQ2MfEvMCMeJb56zkFfw",
+      "name": "Jason Feimster",
+      "url": "https://www.youtube.com/channel/UCOdWQ2MfEvMCMeJb56zkFfw"
+    },
+    "embeddingAllowed": true,
+    "visibility": "public",
+    "provenance": "Owner-supplied YouTube video",
+    "publicationScope": "owner-approved website inclusion",
+    "dogIds": [
+      "dog-brutus"
+    ],
+    "storyIds": [
+      "story-01"
+    ],
+    "collectionIds": [
+      "collection-life-in-pictures",
+      "collection-the-forever-pack",
+      "collection-the-dogs-that-made-me"
+    ],
+    "relationshipEvidence": {
+      "dog": "Original tribute article names Brutus and embeds the video.",
+      "story": "Matching original publication title; no unnamed dog identity inferred",
+      "source": "https://fthustler.wordpress.com/2020/10/12/tribute-to-a-dog/",
+      "precedence": "verified-original-source"
+    },
+    "metadataSource": "https://www.youtube.com/watch?v=FP3eRxct4Hw",
+    "metadataCheckedAt": "2026-12-06",
+    "orientationSource": "Verified encoded stream dimensions in imports/videos/youtube-video-metadata.json",
+    "metadataIncomplete": [],
+    "streamDimensions": {
+      "width": 720,
+      "height": 720
+    },
+    "playerEmbedDimensions": {
+      "iframeUrl": "https://www.youtube.com/embed/FP3eRxct4Hw",
+      "width": 405,
+      "height": 720
+    },
+    "videoFormat": "YouTube Short",
+    "durationIso8601": "PT60S",
+    "verificationSources": [
+      {
+        "id": "watch",
+        "url": "https://www.youtube.com/watch?v=FP3eRxct4Hw",
+        "method": "HTTP GET + ytInitialPlayerResponse parsing",
+        "status": "retrieved"
+      },
+      {
+        "id": "oembed",
+        "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=FP3eRxct4Hw&format=json",
+        "method": "HTTP GET JSON",
+        "status": "retrieved"
+      },
+      {
+        "id": "yt-dlp",
+        "url": "https://www.youtube.com/watch?v=FP3eRxct4Hw",
+        "method": "metadata-only extraction",
+        "status": "retrieved"
+      },
+      {
+        "id": "article",
+        "url": "https://fthustler.wordpress.com/2020/10/12/tribute-to-a-dog/",
+        "method": "Public HTTP GET; article text and embedded video ID inspected",
+        "status": "retrieved",
+        "supports": [
+          "dog association",
+          "existing story relationship",
+          "article publication date"
+        ]
+      },
+      {
+        "id": "local-context",
+        "paths": [
+          "shared/data/media.json",
+          "shared/data/dogs.json",
+          "shared/data/stories.json",
+          "shared/data/collections.json",
+          "shared/data/timelines.json",
+          "registries/properties.json"
+        ],
+        "method": "read-only reference",
+        "status": "inspected; no modifications"
+      }
+    ],
+    "verification": {
+      "checkedOn": "2026-12-06",
+      "status": "verified-core-metadata-with-documented-gaps",
+      "methods": [
+        "public watch-page embedded player JSON",
+        "YouTube oEmbed",
+        "yt-dlp metadata-only --ignore-config --skip-download"
+      ],
+      "playabilityStatus": "OK",
+      "ytDlpAvailability": "public",
+      "ytDlpEmbeddingAllowed": true,
+      "titleAgreesAcrossMethods": true,
+      "streamMetadata": [
+        {
+          "width": 720,
+          "height": 720,
+          "mimeType": "video/mp4; codecs=\"avc1.4D401F\""
+        },
+        {
+          "width": 720,
+          "height": 720,
+          "mimeType": "video/webm; codecs=\"vp9\""
+        },
+        {
+          "width": 480,
+          "height": 480,
+          "mimeType": "video/mp4; codecs=\"avc1.4D401E\""
+        },
+        {
+          "width": 480,
+          "height": 480,
+          "mimeType": "video/webm; codecs=\"vp9\""
+        },
+        {
+          "width": 360,
+          "height": 360,
+          "mimeType": "video/mp4; codecs=\"avc1.4D4015\""
+        },
+        {
+          "width": 360,
+          "height": 360,
+          "mimeType": "video/webm; codecs=\"vp9\""
+        },
+        {
+          "width": 240,
+          "height": 240,
+          "mimeType": "video/mp4; codecs=\"avc1.4D400D\""
+        },
+        {
+          "width": 240,
+          "height": 240,
+          "mimeType": "video/webm; codecs=\"vp9\""
+        },
+        {
+          "width": 144,
+          "height": 144,
+          "mimeType": "video/mp4; codecs=\"avc1.4D400B\""
+        },
+        {
+          "width": 144,
+          "height": 144,
+          "mimeType": "video/webm; codecs=\"vp9\""
+        }
+      ],
+      "orientationBasis": "Encoded stream dimensions corroborated by yt-dlp; player iframe and thumbnail dimensions are not video aspect ratio.",
+      "captionStatus": "no-tracks-advertised-by-watch-page-or-yt-dlp",
+      "playlistStatus": "Unknown; standalone URLs and metadata extraction do not establish all playlist memberships.",
+      "playbackTested": false,
+      "visualContentReviewed": false,
+      "apiUsed": false,
+      "limitations": [
+        "No video or audio files downloaded.",
+        "Metadata availability and embed permission verified; actual playback not tested.",
+        "No recording date established.",
+        "No complete channel playlist enumeration performed.",
+        "yt-dlp installed version 2026.07.04 emitted age warning; not updated."
+      ]
+    },
+    "categories": [
+      "Remembrance",
+      "Tribute",
+      "Family Memories"
+    ],
+    "futurePlacements": [
+      "noble-beasts:heritage-archive",
+      "leash-library:remembrance",
+      "good-dog-gazette:remembrance"
+    ],
+    "propertyIds": [
+      "property-house-of-boxer",
+      "property-memento-canis"
+    ],
+    "editorialPlacements": [
+      "Family legacy",
+      "The Forever Pack"
+    ]
+  },
+  {
+    "id": "media-youtube-LvqtQvYUV_w",
+    "type": "video",
+    "provider": "youtube",
+    "videoId": "LvqtQvYUV_w",
+    "sourceUrl": "https://youtube.com/shorts/LvqtQvYUV_w",
+    "watchUrl": "https://www.youtube.com/watch?v=LvqtQvYUV_w",
+    "kind": "youtube-video",
+    "title": "🐶 A Dog Walking in a World Gone Mad 🌎",
+    "description": "",
+    "thumbnailUrl": "https://i.ytimg.com/vi/LvqtQvYUV_w/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4Ac4FgAKACooCDAgAEAEYTSBUKGUwD6Lzl_8DDgiJ6dC5Bhjg6gQg4KgB&rs=AOn4CLBXsFK7X39-RGWpISIW1RscZ7ed3Q&usqp=CBU",
+    "publicationDate": "2022-11-23T01:16:03-08:00",
+    "durationSeconds": 30,
+    "orientation": "portrait",
+    "aspectRatio": "9 / 16",
+    "channel": {
+      "id": "UCOdWQ2MfEvMCMeJb56zkFfw",
+      "name": "Jason Feimster",
+      "url": "https://www.youtube.com/channel/UCOdWQ2MfEvMCMeJb56zkFfw"
+    },
+    "embeddingAllowed": true,
+    "visibility": "public",
+    "provenance": "Owner-supplied YouTube video",
+    "publicationScope": "owner-approved website inclusion",
+    "dogIds": [
+      "dog-hercules"
+    ],
+    "storyIds": [],
+    "collectionIds": [
+      "collection-life-in-pictures"
+    ],
+    "relationshipEvidence": {
+      "dog": "Owner explicitly confirmed Hercules is featured.",
+      "story": null,
+      "source": "Owner confirmation, Phase 02E",
+      "precedence": "owner-confirmed"
+    },
+    "metadataSource": "https://www.youtube.com/watch?v=LvqtQvYUV_w",
+    "metadataCheckedAt": "2026-12-06",
+    "orientationSource": "Verified encoded stream dimensions in imports/videos/youtube-video-metadata.json",
+    "metadataIncomplete": [],
+    "streamDimensions": {
+      "width": 720,
+      "height": 1280
+    },
+    "playerEmbedDimensions": {
+      "iframeUrl": "https://www.youtube.com/embed/LvqtQvYUV_w",
+      "width": 405,
+      "height": 720
+    },
+    "videoFormat": "YouTube Short",
+    "durationIso8601": "PT30S",
+    "verificationSources": [
+      {
+        "id": "watch",
+        "url": "https://www.youtube.com/watch?v=LvqtQvYUV_w",
+        "method": "HTTP GET + ytInitialPlayerResponse parsing",
+        "status": "retrieved"
+      },
+      {
+        "id": "oembed",
+        "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=LvqtQvYUV_w&format=json",
+        "method": "HTTP GET JSON",
+        "status": "retrieved"
+      },
+      {
+        "id": "yt-dlp",
+        "url": "https://www.youtube.com/watch?v=LvqtQvYUV_w",
+        "method": "metadata-only extraction",
+        "status": "retrieved"
+      },
+      {
+        "id": "local-context",
+        "paths": [
+          "shared/data/media.json",
+          "shared/data/dogs.json",
+          "shared/data/stories.json",
+          "shared/data/collections.json",
+          "shared/data/timelines.json",
+          "registries/properties.json"
+        ],
+        "method": "read-only reference",
+        "status": "inspected; no modifications"
+      },
+      {
+        "id": "owner-confirmation-phase-02e",
+        "method": "Owner confirmation in Phase 02E instructions",
+        "status": "confirmed",
+        "supports": [
+          "dog association"
+        ]
+      }
+    ],
+    "verification": {
+      "checkedOn": "2026-12-06",
+      "status": "verified-core-metadata-with-documented-gaps",
+      "methods": [
+        "public watch-page embedded player JSON",
+        "YouTube oEmbed",
+        "yt-dlp metadata-only --ignore-config --skip-download"
+      ],
+      "playabilityStatus": "OK",
+      "ytDlpAvailability": "public",
+      "ytDlpEmbeddingAllowed": true,
+      "titleAgreesAcrossMethods": true,
+      "streamMetadata": [
+        {
+          "width": 720,
+          "height": 1280,
+          "mimeType": "video/mp4; codecs=\"avc1.64001F\""
+        },
+        {
+          "width": 720,
+          "height": 1280,
+          "mimeType": "video/webm; codecs=\"vp9\""
+        },
+        {
+          "width": 480,
+          "height": 854,
+          "mimeType": "video/mp4; codecs=\"avc1.4D401F\""
+        },
+        {
+          "width": 480,
+          "height": 854,
+          "mimeType": "video/webm; codecs=\"vp9\""
+        },
+        {
+          "width": 360,
+          "height": 640,
+          "mimeType": "video/mp4; codecs=\"avc1.4D401E\""
+        },
+        {
+          "width": 360,
+          "height": 640,
+          "mimeType": "video/webm; codecs=\"vp9\""
+        },
+        {
+          "width": 240,
+          "height": 426,
+          "mimeType": "video/mp4; codecs=\"avc1.4D4015\""
+        },
+        {
+          "width": 240,
+          "height": 426,
+          "mimeType": "video/webm; codecs=\"vp9\""
+        },
+        {
+          "width": 144,
+          "height": 256,
+          "mimeType": "video/mp4; codecs=\"avc1.4D400C\""
+        },
+        {
+          "width": 144,
+          "height": 256,
+          "mimeType": "video/webm; codecs=\"vp9\""
+        }
+      ],
+      "orientationBasis": "Encoded stream dimensions corroborated by yt-dlp; player iframe and thumbnail dimensions are not video aspect ratio.",
+      "captionStatus": "advertised-tracks-inspected",
+      "playlistStatus": "Unknown; standalone URLs and metadata extraction do not establish all playlist memberships.",
+      "playbackTested": false,
+      "visualContentReviewed": false,
+      "apiUsed": false,
+      "limitations": [
+        "No video or audio files downloaded.",
+        "Metadata availability and embed permission verified; actual playback not tested.",
+        "No recording date established.",
+        "No complete channel playlist enumeration performed.",
+        "yt-dlp installed version 2026.07.04 emitted age warning; not updated."
+      ]
+    },
+    "categories": [
+      "Everyday Life",
+      "Dog Walks",
+      "Adventures"
+    ],
+    "futurePlacements": [
+      "urban-pack:media-wall",
+      "pack-ops:mission-logs",
+      "noble-beasts:family-film-archive",
+      "neighborhood-hound:dog-walks",
+      "road-dog-chronicles",
+      "good-dog-gazette:life-with-dogs"
+    ],
+    "propertyIds": [
+      "property-house-of-boxer",
+      "property-memento-canis"
+    ],
+    "editorialPlacements": [
+      "Everyday Adventures",
+      "Life With Boxers"
+    ]
+  },
+  {
+    "id": "media-youtube-z75IeZ5Hz4Y",
+    "type": "video",
+    "provider": "youtube",
+    "videoId": "z75IeZ5Hz4Y",
+    "sourceUrl": "https://youtu.be/z75IeZ5Hz4Y",
+    "watchUrl": "https://www.youtube.com/watch?v=z75IeZ5Hz4Y",
+    "kind": "tribute-film",
+    "title": "Cookie \"The Princess\" - Forever in Our Hearts",
+    "description": "Rescued Cookie, a fawn boxer in Sept. 2009 from Animal Welfare League of Arlington, VA. \n\nShe left this world after suffering a massive stroke on Jan. 4th, 2015. She will be missed. This video is some of the pictures I have collected on my iPhoto album over the years. \n\nI created this video with the YouTube Slideshow Creator (http://www.youtube.com/upload)",
+    "thumbnailUrl": "https://i.ytimg.com/vi/z75IeZ5Hz4Y/maxresdefault.jpg",
+    "publicationDate": "2015-01-12T15:26:31-08:00",
+    "durationSeconds": 104,
+    "orientation": "landscape",
+    "aspectRatio": "4 / 3",
+    "channel": {
+      "id": "UCOdWQ2MfEvMCMeJb56zkFfw",
+      "name": "Jason Feimster",
+      "url": "https://www.youtube.com/channel/UCOdWQ2MfEvMCMeJb56zkFfw"
+    },
+    "embeddingAllowed": true,
+    "visibility": "public",
+    "provenance": "Owner-supplied YouTube video",
+    "publicationScope": "owner-approved website inclusion",
+    "dogIds": [
+      "dog-cookie"
+    ],
+    "storyIds": [],
+    "collectionIds": [
+      "collection-life-in-pictures",
+      "collection-the-forever-pack",
+      "collection-the-dogs-that-made-me"
+    ],
+    "relationshipEvidence": {
+      "dog": "Original video title and description identify Cookie.",
+      "story": null,
+      "source": "https://www.youtube.com/watch?v=z75IeZ5Hz4Y",
+      "precedence": "verified-original-source"
+    },
+    "metadataSource": "https://www.youtube.com/watch?v=z75IeZ5Hz4Y",
+    "metadataCheckedAt": "2026-12-06",
+    "orientationSource": "Verified encoded stream dimensions in imports/videos/youtube-video-metadata.json",
+    "metadataIncomplete": [],
+    "streamDimensions": {
+      "width": 1440,
+      "height": 1080
+    },
+    "playerEmbedDimensions": {
+      "iframeUrl": "https://www.youtube.com/embed/z75IeZ5Hz4Y",
+      "width": 960,
+      "height": 720
+    },
+    "videoFormat": "YouTube video",
+    "durationIso8601": "PT104S",
+    "verificationSources": [
+      {
+        "id": "watch",
+        "url": "https://www.youtube.com/watch?v=z75IeZ5Hz4Y",
+        "method": "HTTP GET + ytInitialPlayerResponse parsing",
+        "status": "retrieved"
+      },
+      {
+        "id": "oembed",
+        "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=z75IeZ5Hz4Y&format=json",
+        "method": "HTTP GET JSON",
+        "status": "retrieved"
+      },
+      {
+        "id": "yt-dlp",
+        "url": "https://www.youtube.com/watch?v=z75IeZ5Hz4Y",
+        "method": "metadata-only extraction",
+        "status": "retrieved"
+      },
+      {
+        "id": "local-context",
+        "paths": [
+          "shared/data/media.json",
+          "shared/data/dogs.json",
+          "shared/data/stories.json",
+          "shared/data/collections.json",
+          "shared/data/timelines.json",
+          "registries/properties.json"
+        ],
+        "method": "read-only reference",
+        "status": "inspected; no modifications"
+      }
+    ],
+    "verification": {
+      "checkedOn": "2026-12-06",
+      "status": "verified-core-metadata-with-documented-gaps",
+      "methods": [
+        "public watch-page embedded player JSON",
+        "YouTube oEmbed",
+        "yt-dlp metadata-only --ignore-config --skip-download"
+      ],
+      "playabilityStatus": "OK",
+      "ytDlpAvailability": "public",
+      "ytDlpEmbeddingAllowed": true,
+      "titleAgreesAcrossMethods": true,
+      "streamMetadata": [
+        {
+          "width": 1440,
+          "height": 1080,
+          "mimeType": "video/mp4; codecs=\"avc1.640028\""
+        },
+        {
+          "width": 480,
+          "height": 360,
+          "mimeType": "video/mp4; codecs=\"avc1.4D401E\""
+        }
+      ],
+      "orientationBasis": "Encoded stream dimensions corroborated by yt-dlp; player iframe and thumbnail dimensions are not video aspect ratio.",
+      "captionStatus": "no-tracks-advertised-by-watch-page-or-yt-dlp",
+      "playlistStatus": "Unknown; standalone URLs and metadata extraction do not establish all playlist memberships.",
+      "playbackTested": false,
+      "visualContentReviewed": false,
+      "apiUsed": false,
+      "limitations": [
+        "No video or audio files downloaded.",
+        "Metadata availability and embed permission verified; actual playback not tested.",
+        "No recording date established.",
+        "No complete channel playlist enumeration performed.",
+        "yt-dlp installed version 2026.07.04 emitted age warning; not updated."
+      ]
+    },
+    "categories": [
+      "Remembrance",
+      "Tribute",
+      "Family Memories"
+    ],
+    "futurePlacements": [
+      "noble-beasts:heritage-archive",
+      "leash-library:family-history"
+    ],
+    "propertyIds": [
+      "property-house-of-boxer",
+      "property-memento-canis"
+    ],
+    "editorialPlacements": [
+      "Family legacy",
+      "The Forever Pack"
+    ]
+  },
+  {
+    "id": "media-youtube-dCV2xG6L5Ak",
+    "type": "video",
+    "provider": "youtube",
+    "videoId": "dCV2xG6L5Ak",
+    "sourceUrl": "https://youtu.be/dCV2xG6L5Ak",
+    "watchUrl": "https://www.youtube.com/watch?v=dCV2xG6L5Ak",
+    "kind": "tribute-film",
+    "title": "The Loss of Another Four-Legged Friend’s Love",
+    "description": "Every love story ends in loss. The deeper the love, the more painful the loss. This is a feature not a bug. It’s all worth it.\n\nFor the animals who live among us and and for those who have passed on. Their spirits are never far from our hearts.\n\nTo my late #CocoTheBoxer, I do not know why life dealt you the cards it did. If the saying “the good die young” bears any truth, then you proved divine.\n\nI am forever grateful that the time you were here among the living, I had the distinct honor and privilege to share it with you.\n\nYou remain the sweetest canine I’ve ever had the good fortune of befriending. It is your friendship I miss most, and in recognizing it’s absence causes death’s cold sting to feel so real even now.\n\nFarewell, Master, yet not farewell,\nWhere I go, ye too shall dwell.\nI am gone, before your face,\nA moment’s time, a little space.\nWhen ye come where I have stepped\nYe will wonder why ye wept.\n - After Death by Edwin Arnold\n\nOh! One more thing.\n\n#GingerTheBoxer wanted me to tell you that while you’re at that next place just this side Heaven called Rainbow Ridge, not to spend your time worrying about us.\n\nYou just go rest high on that mountain, she will take it from here. She promises the fam remains in good hands (she said “paws” but I’m paraphrasing).\n\nSay hello to Brutus and Cookie!\n\nP.S. I love you.",
+    "thumbnailUrl": "https://i.ytimg.com/vi/dCV2xG6L5Ak/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHeA4AC4AOKAgwIABABGGUgVihTMA8=&rs=AOn4CLAEroMI-DYxZQ_Rfbi1FxWB6zlQfg",
+    "publicationDate": "2021-12-05T11:55:22-08:00",
+    "durationSeconds": 346,
+    "orientation": "square",
+    "aspectRatio": "1 / 1",
+    "channel": {
+      "id": "UCOdWQ2MfEvMCMeJb56zkFfw",
+      "name": "Jason Feimster",
+      "url": "https://www.youtube.com/channel/UCOdWQ2MfEvMCMeJb56zkFfw"
+    },
+    "embeddingAllowed": true,
+    "visibility": "public",
+    "provenance": "Owner-supplied YouTube video",
+    "publicationScope": "owner-approved website inclusion",
+    "dogIds": [
+      "dog-coco"
+    ],
+    "storyIds": [
+      "story-03",
+      "story-02"
+    ],
+    "collectionIds": [
+      "collection-life-in-pictures",
+      "collection-the-forever-pack",
+      "collection-the-dogs-that-made-me",
+      "collection-of-dogs-and-mortals"
+    ],
+    "relationshipEvidence": {
+      "dog": "Original video description identifies Coco; matching article embeds the video.",
+      "story": "Matching original publication title; no unnamed dog identity inferred",
+      "source": "https://fthustler.wordpress.com/2021/11/18/the-loss-of-another-dogs-love/",
+      "precedence": "verified-original-source"
+    },
+    "metadataSource": "https://www.youtube.com/watch?v=dCV2xG6L5Ak",
+    "metadataCheckedAt": "2026-12-06",
+    "orientationSource": "Verified encoded stream dimensions in imports/videos/youtube-video-metadata.json",
+    "metadataIncomplete": [],
+    "streamDimensions": {
+      "width": 720,
+      "height": 720
+    },
+    "playerEmbedDimensions": {
+      "iframeUrl": "https://www.youtube.com/embed/dCV2xG6L5Ak",
+      "width": 960,
+      "height": 720
+    },
+    "videoFormat": "YouTube video",
+    "durationIso8601": "PT346S",
+    "verificationSources": [
+      {
+        "id": "watch",
+        "url": "https://www.youtube.com/watch?v=dCV2xG6L5Ak",
+        "method": "HTTP GET + ytInitialPlayerResponse parsing",
+        "status": "retrieved"
+      },
+      {
+        "id": "oembed",
+        "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=dCV2xG6L5Ak&format=json",
+        "method": "HTTP GET JSON",
+        "status": "retrieved"
+      },
+      {
+        "id": "yt-dlp",
+        "url": "https://www.youtube.com/watch?v=dCV2xG6L5Ak",
+        "method": "metadata-only extraction",
+        "status": "retrieved"
+      },
+      {
+        "id": "article",
+        "url": "https://fthustler.wordpress.com/2021/11/18/the-loss-of-another-dogs-love/",
+        "method": "Public HTTP GET; article text and embedded video ID inspected",
+        "status": "retrieved",
+        "supports": [
+          "dog association",
+          "existing story relationship",
+          "article publication date"
+        ]
+      },
+      {
+        "id": "local-context",
+        "paths": [
+          "shared/data/media.json",
+          "shared/data/dogs.json",
+          "shared/data/stories.json",
+          "shared/data/collections.json",
+          "shared/data/timelines.json",
+          "registries/properties.json"
+        ],
+        "method": "read-only reference",
+        "status": "inspected; no modifications"
+      }
+    ],
+    "verification": {
+      "checkedOn": "2026-12-06",
+      "status": "verified-core-metadata-with-documented-gaps",
+      "methods": [
+        "public watch-page embedded player JSON",
+        "YouTube oEmbed",
+        "yt-dlp metadata-only --ignore-config --skip-download"
+      ],
+      "playabilityStatus": "OK",
+      "ytDlpAvailability": "public",
+      "ytDlpEmbeddingAllowed": true,
+      "titleAgreesAcrossMethods": true,
+      "streamMetadata": [
+        {
+          "width": 720,
+          "height": 720,
+          "mimeType": "video/mp4; codecs=\"avc1.4D401F\""
+        },
+        {
+          "width": 360,
+          "height": 360,
+          "mimeType": "video/mp4; codecs=\"avc1.4D4015\""
+        },
+        {
+          "width": 360,
+          "height": 360,
+          "mimeType": "video/webm; codecs=\"vp9\""
+        },
+        {
+          "width": 144,
+          "height": 144,
+          "mimeType": "video/mp4; codecs=\"avc1.4D400B\""
+        }
+      ],
+      "orientationBasis": "Encoded stream dimensions corroborated by yt-dlp; player iframe and thumbnail dimensions are not video aspect ratio.",
+      "captionStatus": "advertised-tracks-inspected",
+      "playlistStatus": "Unknown; standalone URLs and metadata extraction do not establish all playlist memberships.",
+      "playbackTested": false,
+      "visualContentReviewed": false,
+      "apiUsed": false,
+      "limitations": [
+        "No video or audio files downloaded.",
+        "Metadata availability and embed permission verified; actual playback not tested.",
+        "No recording date established.",
+        "No complete channel playlist enumeration performed.",
+        "yt-dlp installed version 2026.07.04 emitted age warning; not updated."
+      ]
+    },
+    "categories": [
+      "Remembrance",
+      "Tribute",
+      "Family Memories"
+    ],
+    "futurePlacements": [
+      "noble-beasts:heritage-archive",
+      "leash-library:remembrance",
+      "good-dog-gazette:remembrance"
+    ],
+    "propertyIds": [
+      "property-house-of-boxer",
+      "property-memento-canis"
+    ],
+    "editorialPlacements": [
+      "Family legacy",
+      "The Forever Pack"
+    ]
+  },
+  {
+    "id": "media-article-9b57b33af2062f73",
+    "type": "image",
+    "kind": "original-article-image",
+    "path": "/shared/assets/editorial/articles/f25d2-tribute-to-a-dog-thumbnail-1.png",
+    "alt": "Image from the original article",
+    "caption": "Original article image",
+    "provenance": "Owner-supplied WordPress article export",
+    "visibility": "public",
+    "sha256": "9b57b33af2062f732b6e61a599bf4b0135a996bbd7468fe4e8f62958e801501a",
+    "dogIds": [],
+    "storyIds": [
+      "story-01"
+    ],
+    "collectionIds": [],
+    "editorialContextOnly": false
+  },
+  {
+    "id": "media-article-111ea6302a902ff2",
+    "type": "image",
+    "kind": "original-article-image",
+    "path": "/shared/assets/editorial/articles/8079a-img_9299.jpg",
+    "alt": "Image from the original article",
+    "caption": "Original article image",
+    "provenance": "Owner-supplied WordPress article export",
+    "visibility": "public",
+    "sha256": "111ea6302a902ff24ae07defc134531330dc6515d076b85d8e2b39392414d103",
+    "dogIds": [],
+    "storyIds": [
+      "story-01"
+    ],
+    "collectionIds": [],
+    "editorialContextOnly": true
+  },
+  {
+    "id": "media-article-9d587d125d9b2c4d",
+    "type": "image",
+    "kind": "original-article-image",
+    "path": "/shared/assets/editorial/articles/ddd69-243291459_10165585981195006_1362738799220239519_n.jpg",
+    "alt": "Image from the original article",
+    "caption": "Original article image",
+    "provenance": "Owner-supplied WordPress article export",
+    "visibility": "public",
+    "sha256": "9d587d125d9b2c4db2da9ea34d4e0b7f31500a7635ed582dc0547c9f8da7512e",
+    "dogIds": [],
+    "storyIds": [
+      "story-02"
+    ],
+    "collectionIds": [],
+    "editorialContextOnly": false
+  },
+  {
+    "id": "media-article-1aa1a5cb1904975f",
+    "type": "image",
+    "kind": "original-article-image",
+    "path": "/shared/assets/editorial/articles/8f01b-214852040_10165327763025006_5135253386149771418_n.jpg",
+    "alt": "Image from the original article",
+    "caption": "Original article image",
+    "provenance": "Owner-supplied WordPress article export",
+    "visibility": "public",
+    "sha256": "1aa1a5cb1904975fda6b8b649026184b3a4628aab3a3ede8aa2a7fb62562463c",
+    "dogIds": [],
+    "storyIds": [
+      "story-02"
+    ],
+    "collectionIds": [],
+    "editorialContextOnly": false
+  },
+  {
+    "id": "media-article-ccbdd3910c95300d",
+    "type": "image",
+    "kind": "original-article-image",
+    "path": "/shared/assets/editorial/articles/8bc36-e56ba771-e271-4263-9ed0-d37014d74933.jpg",
+    "alt": "Image from the original article",
+    "caption": "Original article image",
+    "provenance": "Owner-supplied WordPress article export",
+    "visibility": "public",
+    "sha256": "ccbdd3910c95300dc17c0d61b04c9d922ec2ca3d66323d8d002761191929ec04",
+    "dogIds": [],
+    "storyIds": [
+      "story-03"
+    ],
+    "collectionIds": [],
+    "editorialContextOnly": false
+  }
+]

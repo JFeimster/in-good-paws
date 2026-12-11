@@ -1,0 +1,316 @@
+{
+  "version": 1,
+  "purpose": "Import mapping, not a replacement canonical registry. Adapt to existing schemas and IDs.",
+  "defaultDogOrder": [
+    "hercules",
+    "ginger",
+    "coco",
+    "brutus",
+    "cookie"
+  ],
+  "media": [
+    {
+      "dogSlug": "hercules",
+      "filename": "hercules-2024-02-21-alexandria-va-regal-portrait.png",
+      "importPath": "imports/photographs/hercules/hercules-2024-02-21-alexandria-va-regal-portrait.png",
+      "title": "The Distinguished Gentleman",
+      "date": "2024-02-21",
+      "dateMeaning": "owner-supplied capture date",
+      "localTime": "14:19",
+      "location": "Alexandria, VA",
+      "originalCaption": null,
+      "altText": "Hercules, a fawn Boxer with a white chest, sitting upright with a serious expression.",
+      "primaryPortrait": true,
+      "kind": "owner-supplied-photograph",
+      "tags": [
+        "portrait",
+        "everyday-life"
+      ],
+      "recommendedPlacements": [
+        "profile hero and directory cards in both properties",
+        "House of Boxer character card",
+        "Noble Beasts portrait",
+        "Dogfather Files dossier",
+        "Pack Ops operative profile"
+      ],
+      "width": 427,
+      "height": 731,
+      "sha256": "3880b9052a89c06477dcf4c65b79814026281b9a7548ca257abf384adf22b2fa",
+      "source": "Owner-supplied in conversation",
+      "publicationScope": "owner-approved website inclusion"
+    },
+    {
+      "dogSlug": "ginger",
+      "filename": "ginger-2023-10-03-alexandria-va-skulls-and-roses-portrait.png",
+      "importPath": "imports/photographs/ginger/ginger-2023-10-03-alexandria-va-skulls-and-roses-portrait.png",
+      "title": "Skulls & Roses",
+      "date": "2023-10-03",
+      "dateMeaning": "owner-supplied capture date",
+      "localTime": "23:51",
+      "location": "Alexandria, VA",
+      "originalCaption": null,
+      "altText": "Ginger, a fawn Boxer with a white chest, sitting with a skulls-and-red-roses bandanna.",
+      "primaryPortrait": true,
+      "kind": "owner-supplied-photograph",
+      "tags": [
+        "portrait",
+        "bandanna",
+        "remembrance"
+      ],
+      "recommendedPlacements": [
+        "profile hero and directory cards in both properties",
+        "Memento Canis remembrance lead portrait",
+        "House of Boxer character card and legacy feature",
+        "Noble Beasts portrait",
+        "Dogfather Files dossier",
+        "Urban Pack art direction"
+      ],
+      "width": 630,
+      "height": 731,
+      "sha256": "a0d9eab4ba9bfef562dc2da0badb7bb56c188624f4dd16c2cd20e9371c509bba",
+      "source": "Owner-supplied in conversation",
+      "publicationScope": "owner-approved website inclusion"
+    },
+    {
+      "dogSlug": "coco",
+      "filename": "coco-2019-09-06-vienna-va-staring-contest.png",
+      "importPath": "imports/photographs/coco/coco-2019-09-06-vienna-va-staring-contest.png",
+      "title": "The Staring Contest",
+      "date": "2019-09-06",
+      "dateMeaning": "owner-supplied capture date",
+      "localTime": "12:15",
+      "location": "Vienna, VA",
+      "originalCaption": "Shhhh! We’re having a staring contest... and I’m losing badly. 👀",
+      "altText": "Coco, a white Boxer wearing a pink collar, looking directly at the camera.",
+      "primaryPortrait": true,
+      "kind": "owner-supplied-photograph",
+      "tags": [
+        "portrait",
+        "everyday-life",
+        "humor"
+      ],
+      "recommendedPlacements": [
+        "profile hero and directory cards in both properties",
+        "House of Boxer character card",
+        "Hall of Nonsense",
+        "Noble Beasts portrait",
+        "Dogfather Files dossier"
+      ],
+      "width": 548,
+      "height": 731,
+      "sha256": "cde38ad7f0dfa29382398e9e4bb119468507fd376112c79757918bf5b663099b",
+      "source": "Owner-supplied in conversation",
+      "publicationScope": "owner-approved website inclusion"
+    },
+    {
+      "dogSlug": "brutus",
+      "filename": "brutus-2020-03-28-statesville-nc-portrait.png",
+      "importPath": "imports/photographs/brutus/brutus-2020-03-28-statesville-nc-portrait.png",
+      "title": "Brutus — March 2020",
+      "date": "2020-03-28",
+      "dateMeaning": "owner-supplied capture date",
+      "localTime": "16:53",
+      "location": "Statesville, NC",
+      "originalCaption": null,
+      "altText": "Brutus, a brindle Boxer with a white chest, sitting on a patterned rug with his tongue out.",
+      "primaryPortrait": true,
+      "kind": "owner-supplied-photograph",
+      "tags": [
+        "portrait",
+        "everyday-life"
+      ],
+      "recommendedPlacements": [
+        "profile hero and directory cards in both properties",
+        "Memento Canis legacy and remembrance where eligible",
+        "House of Boxer character card",
+        "Noble Beasts portrait",
+        "Dogfather Files dossier"
+      ],
+      "width": 548,
+      "height": 731,
+      "sha256": "f87770c9c36c6cefa870f89ff439947d98b63573416e6bee60011aabea2ed1b7",
+      "source": "Owner-supplied in conversation",
+      "publicationScope": "owner-approved website inclusion"
+    },
+    {
+      "dogSlug": "cookie",
+      "filename": "cookie-2010-05-10-happy-portrait.png",
+      "importPath": "imports/photographs/cookie/cookie-2010-05-10-happy-portrait.png",
+      "title": "The Cookie Grin",
+      "date": "2010-05-10",
+      "dateMeaning": "owner-supplied capture date",
+      "localTime": "17:56",
+      "location": null,
+      "originalCaption": null,
+      "altText": "Cookie, a fawn and white Boxer with floppy ears and a wide open-mouthed expression.",
+      "primaryPortrait": true,
+      "kind": "owner-supplied-photograph",
+      "tags": [
+        "portrait",
+        "family-memories"
+      ],
+      "recommendedPlacements": [
+        "replace missing portrait in both properties",
+        "House of Boxer character card",
+        "Noble Beasts portrait",
+        "family archive"
+      ],
+      "width": 720,
+      "height": 540,
+      "sha256": "1ebbabd8e4c60c3b824ece386d8cbaac5a19753aee3d8732562da83baf96a261",
+      "source": "Owner-supplied in conversation",
+      "publicationScope": "owner-approved website inclusion"
+    },
+    {
+      "dogSlug": "ginger",
+      "filename": "ginger-2020-03-28-statesville-nc-bone-to-pick.png",
+      "importPath": "imports/photographs/ginger/ginger-2020-03-28-statesville-nc-bone-to-pick.png",
+      "title": "A Bone to Pick",
+      "date": "2020-03-28",
+      "dateMeaning": "owner-supplied capture date",
+      "localTime": "13:50",
+      "location": "Statesville, NC",
+      "originalCaption": "#GingerTheBoxer has a bone to pick with you. 🦴",
+      "altText": "Ginger lying on a patterned rug holding a chew stick between her paws.",
+      "primaryPortrait": false,
+      "kind": "owner-supplied-photograph",
+      "tags": [
+        "everyday-life",
+        "humor"
+      ],
+      "recommendedPlacements": [
+        "Ginger gallery in both properties",
+        "House of Boxer Hall of Nonsense",
+        "The Usual Mutts",
+        "future Dogfather Files humor collection"
+      ],
+      "width": 548,
+      "height": 731,
+      "sha256": "4423d68e0ee0d2fac51ef00938e0f6573a239069ee6f4c020dd3cc38e538ca8e",
+      "source": "Owner-supplied in conversation",
+      "publicationScope": "owner-approved website inclusion"
+    },
+    {
+      "dogSlug": "ginger",
+      "filename": "ginger-2017-03-25-family-announcement-facebook.png",
+      "importPath": "imports/photographs/ginger/ginger-2017-03-25-family-announcement-facebook.png",
+      "title": "Meet Ginger",
+      "date": "2017-03-25",
+      "dateMeaning": "Facebook post date (capture date not established)",
+      "localTime": null,
+      "location": null,
+      "originalCaption": "Friends, meet Ginger. She's the newest member of the Feimster family.",
+      "altText": "Archived Facebook post introducing Ginger, with three photographs of her as a puppy beside Easter decorations.",
+      "primaryPortrait": false,
+      "kind": "archival-social-post-screenshot",
+      "tags": [
+        "puppy",
+        "family-history",
+        "archival-screenshot"
+      ],
+      "recommendedPlacements": [
+        "Ginger life timeline",
+        "House of Boxer pack history",
+        "Memento Canis remembrance gallery",
+        "The Dogs That Made Me editorial context"
+      ],
+      "width": 540,
+      "height": 610,
+      "sha256": "b5841594d16949bf8d7c5ee3435981fbaf32ea8e336f207763e1fe35765a3b27",
+      "source": "Owner-supplied in conversation",
+      "publicationScope": "owner-approved website inclusion"
+    },
+    {
+      "dogSlug": "ginger",
+      "filename": "ginger-2017-03-25-coming-home-facebook.png",
+      "importPath": "imports/photographs/ginger/ginger-2017-03-25-coming-home-facebook.png",
+      "title": "Coming Home",
+      "date": "2017-03-25",
+      "dateMeaning": "Facebook post date (capture date not established)",
+      "localTime": null,
+      "location": null,
+      "originalCaption": "Happy family. 😁 Now time for Ginger to go home and meet Brutus. 🐶",
+      "altText": "Archived Facebook post showing two family members holding Ginger as a puppy.",
+      "primaryPortrait": false,
+      "kind": "archival-social-post-screenshot",
+      "tags": [
+        "family-history",
+        "homecoming",
+        "archival-screenshot"
+      ],
+      "recommendedPlacements": [
+        "Ginger life timeline",
+        "House of Boxer pack history",
+        "Memento Canis remembrance gallery",
+        "family legacy"
+      ],
+      "width": 615,
+      "height": 580,
+      "sha256": "e7560ecc766ad1a7af4af6ca00ba542f94a2a7b0aa5dae537fae91d8a0c0286a",
+      "source": "Owner-supplied in conversation",
+      "publicationScope": "owner-approved website inclusion"
+    },
+    {
+      "dogSlug": "ginger",
+      "filename": "ginger-reading-together-on-the-couch.png",
+      "importPath": "imports/photographs/ginger/ginger-reading-together-on-the-couch.png",
+      "title": "A Life Shared",
+      "date": null,
+      "dateMeaning": "unknown",
+      "localTime": null,
+      "location": null,
+      "originalCaption": null,
+      "altText": "Ginger sitting on a couch facing a person reading a book.",
+      "primaryPortrait": false,
+      "kind": "owner-supplied-photograph",
+      "tags": [
+        "companionship",
+        "everyday-life",
+        "family-memories"
+      ],
+      "recommendedPlacements": [
+        "Ginger gallery in both properties",
+        "Memento Canis featured companionship image",
+        "The Dogs That Made Me editorial feature",
+        "House of Boxer family stories",
+        "future Leash Library feature"
+      ],
+      "width": 975,
+      "height": 731,
+      "sha256": "1ff91e91134a1793d761d36a0a5e95670f0482ea2f54c5d16ec330bb72dd52e7",
+      "source": "Owner-supplied in conversation",
+      "publicationScope": "owner-approved website inclusion"
+    }
+  ],
+  "profileUpdates": [
+    {
+      "dogSlug": "ginger",
+      "lifeStatus": "deceased",
+      "evidence": "Owner explicitly reported Ginger’s passing in conversation.",
+      "deathDate": null,
+      "reportedAgeText": "9 11/12 years",
+      "ageNote": "Owner wording; do not infer birth/death dates or exact time in family."
+    }
+  ],
+  "timelineSuggestions": [
+    {
+      "dogSlug": "ginger",
+      "date": "2017-03-25",
+      "title": "Introducing Ginger / coming home",
+      "evidenceMediaFilenames": [
+        "ginger-2017-03-25-family-announcement-facebook.png",
+        "ginger-2017-03-25-coming-home-facebook.png"
+      ],
+      "note": "Two dated Facebook posts document the family announcement and planned homecoming. Do not invent an exact adoption or meeting time."
+    }
+  ],
+  "externalMediaSources": [
+    {
+      "dogSlug": "brutus",
+      "type": "photo-album",
+      "provider": "Google Photos",
+      "url": "https://photos.app.goo.gl/TyJ8WFJ5XHEKSpSu5",
+      "accessStatus": "not verified"
+    }
+  ]
+}

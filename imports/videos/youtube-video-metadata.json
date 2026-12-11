@@ -1,0 +1,1593 @@
+{
+  "schemaVersion": "1.0",
+  "researchDate": "2026-12-06",
+  "purpose": "Independent research staging; not canonical integration or publication.",
+  "fieldConventions": {
+    "null": "Unavailable or unestablished factual metadata; see field-specific status.",
+    "editorialRecommendations": "Generated recommendations, not original source text.",
+    "dates": "Publication timestamps retain source offset; never treated as recording dates.",
+    "dimensions": "Encoded video dimensions are separate from iframe layout dimensions."
+  },
+  "methodsNotUsed": {
+    "YouTubeDataApi": "No suitably named existing API key found in process environment; no API request or charge incurred.",
+    "browserPlayback": "Not used; public HTTP and metadata extraction succeeded.",
+    "search": "Exact-ID search returned no results; web page reader failed, direct public HTTP succeeded."
+  },
+  "videos": [
+    {
+      "videoId": "FP3eRxct4Hw",
+      "existingMediaId": "media-youtube-FP3eRxct4Hw",
+      "sourceMetadata": {
+        "originalTitle": "I Lost A Friend Today: Tribute To A Dog",
+        "originalSourceUrl": "https://youtube.com/shorts/FP3eRxct4Hw",
+        "canonicalWatchUrl": "https://www.youtube.com/watch?v=FP3eRxct4Hw",
+        "youtubeDeclaredCanonicalUrl": "https://www.youtube.com/shorts/FP3eRxct4Hw",
+        "embedUrl": "https://www.youtube.com/embed/FP3eRxct4Hw",
+        "originalDescription": "I lost a special friend today; the kind you can’t replace. The type of friend who if you were half as good as the person they believe you to be, you’d be twice the person you are… that kind of friend. This day has haunted my mind for quite some time, and today it has become a reality.\n\nIf anyone would like to know what the hardest part of owning a dog is, I can with complete conviction report it’s \"the goodbye.”",
+        "descriptionStatus": "retrieved-verbatim",
+        "channel": {
+          "name": "Jason Feimster",
+          "id": "UCOdWQ2MfEvMCMeJb56zkFfw",
+          "url": "https://www.youtube.com/channel/UCOdWQ2MfEvMCMeJb56zkFfw",
+          "handleUrl": "https://www.youtube.com/@JasonFeimster"
+        },
+        "publicationDate": "2020-10-12T21:24:07-07:00",
+        "uploadDate": "2020-10-12T21:24:07-07:00",
+        "recordingDate": null,
+        "durationSeconds": 60,
+        "durationIso8601": "PT60S",
+        "durationEvidence": {
+          "videoDetailsSeconds": "60",
+          "microformatSeconds": "60",
+          "ytDlpSeconds": 60
+        },
+        "videoFormat": "YouTube Short",
+        "orientation": "square",
+        "aspectRatio": "1:1",
+        "streamDimensions": {
+          "width": 720,
+          "height": 720
+        },
+        "playerEmbedDimensions": {
+          "iframeUrl": "https://www.youtube.com/embed/FP3eRxct4Hw",
+          "width": 405,
+          "height": 720
+        },
+        "oembedDimensions": {
+          "width": 200,
+          "height": 150
+        },
+        "thumbnailUrls": [
+          {
+            "url": "https://i.ytimg.com/vi/FP3eRxct4Hw/hqdefault.jpg?sqp=-oaymwE8CKgBEF5IWvKriqkDLwgBFQAAAAAYACUAAMhCPQCAokN4AfABAfgBzgWAAtAFigIMCAAQARhyIEEoQDAP&rs=AOn4CLBkt87lb2vP67lMEsc0Os3aX1g4Tg",
+            "width": 168,
+            "height": 94
+          },
+          {
+            "url": "https://i.ytimg.com/vi/FP3eRxct4Hw/hqdefault.jpg?sqp=-oaymwE8CMQBEG5IWvKriqkDLwgBFQAAAAAYACUAAMhCPQCAokN4AfABAfgBzgWAAtAFigIMCAAQARhyIEEoQDAP&rs=AOn4CLBYfMWjPcZYPAsrhKPcRy8a3ZF-YA",
+            "width": 196,
+            "height": 110
+          },
+          {
+            "url": "https://i.ytimg.com/vi/FP3eRxct4Hw/hqdefault.jpg?sqp=-oaymwE9CPYBEIoBSFryq4qpAy8IARUAAAAAGAAlAADIQj0AgKJDeAHwAQH4Ac4FgALQBYoCDAgAEAEYciBBKEAwDw==&rs=AOn4CLC5ffIOG9hMAgw2pAabjUVI0a4I_Q",
+            "width": 246,
+            "height": 138
+          },
+          {
+            "url": "https://i.ytimg.com/vi/FP3eRxct4Hw/hqdefault.jpg?sqp=-oaymwE9CNACELwBSFryq4qpAy8IARUAAAAAGAAlAADIQj0AgKJDeAHwAQH4Ac4FgALQBYoCDAgAEAEYciBBKEAwDw==&rs=AOn4CLCUU3lL9FaZAoG0QV-QIX82zl8inA",
+            "width": 336,
+            "height": 188
+          },
+          {
+            "url": "https://i.ytimg.com/vi/FP3eRxct4Hw/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4Ac4FgALQBYoCDAgAEAEYciBBKEAwDw==&rs=AOn4CLBCNKossz7OMohifyU1nUmj7O_2hA",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "url": "https://i.ytimg.com/vi/FP3eRxct4Hw/hqdefault.jpg",
+            "width": 480,
+            "height": 360,
+            "source": "oEmbed"
+          }
+        ],
+        "tags": [
+          "mans best friend",
+          "tribute to a dog",
+          "loss of a dog",
+          "pet loss",
+          "grief"
+        ],
+        "hashtags": null,
+        "youtubeCategory": "Pets & Animals",
+        "playlistAssociations": null,
+        "captions": null,
+        "transcript": null,
+        "publicAvailability": "public",
+        "embeddingAllowed": true
+      },
+      "verification": {
+        "checkedOn": "2026-12-06",
+        "status": "verified-core-metadata-with-documented-gaps",
+        "methods": [
+          "public watch-page embedded player JSON",
+          "YouTube oEmbed",
+          "yt-dlp metadata-only --ignore-config --skip-download"
+        ],
+        "playabilityStatus": "OK",
+        "ytDlpAvailability": "public",
+        "ytDlpEmbeddingAllowed": true,
+        "titleAgreesAcrossMethods": true,
+        "streamMetadata": [
+          {
+            "width": 720,
+            "height": 720,
+            "mimeType": "video/mp4; codecs=\"avc1.4D401F\""
+          },
+          {
+            "width": 720,
+            "height": 720,
+            "mimeType": "video/webm; codecs=\"vp9\""
+          },
+          {
+            "width": 480,
+            "height": 480,
+            "mimeType": "video/mp4; codecs=\"avc1.4D401E\""
+          },
+          {
+            "width": 480,
+            "height": 480,
+            "mimeType": "video/webm; codecs=\"vp9\""
+          },
+          {
+            "width": 360,
+            "height": 360,
+            "mimeType": "video/mp4; codecs=\"avc1.4D4015\""
+          },
+          {
+            "width": 360,
+            "height": 360,
+            "mimeType": "video/webm; codecs=\"vp9\""
+          },
+          {
+            "width": 240,
+            "height": 240,
+            "mimeType": "video/mp4; codecs=\"avc1.4D400D\""
+          },
+          {
+            "width": 240,
+            "height": 240,
+            "mimeType": "video/webm; codecs=\"vp9\""
+          },
+          {
+            "width": 144,
+            "height": 144,
+            "mimeType": "video/mp4; codecs=\"avc1.4D400B\""
+          },
+          {
+            "width": 144,
+            "height": 144,
+            "mimeType": "video/webm; codecs=\"vp9\""
+          }
+        ],
+        "orientationBasis": "Encoded stream dimensions corroborated by yt-dlp; player iframe and thumbnail dimensions are not video aspect ratio.",
+        "captionStatus": "no-tracks-advertised-by-watch-page-or-yt-dlp",
+        "playlistStatus": "Unknown; standalone URLs and metadata extraction do not establish all playlist memberships.",
+        "playbackTested": false,
+        "visualContentReviewed": false,
+        "apiUsed": false,
+        "limitations": [
+          "No video or audio files downloaded.",
+          "Metadata availability and embed permission verified; actual playback not tested.",
+          "No recording date established.",
+          "No complete channel playlist enumeration performed.",
+          "yt-dlp installed version 2026.07.04 emitted age warning; not updated."
+        ]
+      },
+      "sources": [
+        {
+          "id": "watch",
+          "url": "https://www.youtube.com/watch?v=FP3eRxct4Hw",
+          "method": "HTTP GET + ytInitialPlayerResponse parsing",
+          "status": "retrieved"
+        },
+        {
+          "id": "oembed",
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=FP3eRxct4Hw&format=json",
+          "method": "HTTP GET JSON",
+          "status": "retrieved"
+        },
+        {
+          "id": "yt-dlp",
+          "url": "https://www.youtube.com/watch?v=FP3eRxct4Hw",
+          "method": "metadata-only extraction",
+          "status": "retrieved"
+        },
+        {
+          "id": "article",
+          "url": "https://fthustler.wordpress.com/2020/10/12/tribute-to-a-dog/",
+          "method": "Public HTTP GET; article text and embedded video ID inspected",
+          "status": "retrieved",
+          "supports": [
+            "dog association",
+            "existing story relationship",
+            "article publication date"
+          ]
+        },
+        {
+          "id": "local-context",
+          "paths": [
+            "shared/data/media.json",
+            "shared/data/dogs.json",
+            "shared/data/stories.json",
+            "shared/data/collections.json",
+            "shared/data/timelines.json",
+            "registries/properties.json"
+          ],
+          "method": "read-only reference",
+          "status": "inspected; no modifications"
+        }
+      ],
+      "supportedContent": {
+        "basis": "Original title, description, tags and linked article where stated; no full audiovisual review.",
+        "associatedDogs": [
+          {
+            "dogId": "dog-brutus",
+            "role": "tribute subject",
+            "status": "source-supported",
+            "evidence": "The article names Brutus, describes a video of photos of Brutus over the years, and directly embeds FP3eRxct4Hw. Identity is supported by the associated article, not by the video title alone.",
+            "sourceRefs": [
+              "article"
+            ]
+          }
+        ],
+        "peopleAppearing": null,
+        "peopleNotes": "No person appearing in the video was identified. Channel authorship does not establish visual appearance.",
+        "activities": null,
+        "events": [
+          {
+            "event": "Brutus remembrance article publication",
+            "date": "2020-10-12",
+            "precision": "day",
+            "status": "source-verified-publication",
+            "recordingDate": false
+          },
+          {
+            "event": "Brutus death",
+            "date": "2020-10-12",
+            "precision": "day",
+            "status": "candidate-inferred-from-article-dateline-and-today-wording; review before canonical life-event integration",
+            "recordingDate": false
+          }
+        ],
+        "locations": null,
+        "relevantMemories": [
+          "The article recalls Brutus as a companion to the author and his wife.",
+          "Article describes a compilation of photographs taken over the years."
+        ],
+        "originalHumorOrCaptions": null,
+        "articleRelationships": [
+          {
+            "storyId": "story-01",
+            "url": "https://fthustler.wordpress.com/2020/10/12/tribute-to-a-dog/",
+            "status": "verified-direct-video-embed",
+            "evidence": "The article names Brutus, describes a video of photos of Brutus over the years, and directly embeds FP3eRxct4Hw. Identity is supported by the associated article, not by the video title alone."
+          }
+        ]
+      },
+      "editorialRecommendations": {
+        "status": "generated-proposals-not-source-metadata",
+        "shortDisplayTitle": "Remembering Brutus",
+        "conciseDescription": "A one-minute tribute associated with Jason Feimster’s article remembering Brutus.",
+        "suggestedCaption": "Remembering Brutus and a life shared together.",
+        "searchKeywords": [
+          "Brutus",
+          "dog tribute",
+          "pet loss",
+          "friendship"
+        ],
+        "contentCategories": [
+          "remembrance",
+          "personal history",
+          "tribute"
+        ],
+        "recommendedDogIds": [
+          "dog-brutus"
+        ],
+        "mentionedDogIds": null,
+        "collections": [
+          {
+            "id": "collection-life-in-pictures",
+            "status": "existing-concept-collection; proposed association"
+          },
+          {
+            "id": "collection-the-forever-pack",
+            "status": "existing-concept-collection; proposed association"
+          }
+        ],
+        "additionalCollectionCandidates": [
+          {
+            "id": "collection-the-dogs-that-made-me",
+            "condition": "Optional personal history curation, not an existing canonical link."
+          }
+        ],
+        "timelineAssociations": [
+          {
+            "event": "Brutus remembrance article publication",
+            "date": "2020-10-12",
+            "precision": "day",
+            "status": "source-verified-publication",
+            "recordingDate": false
+          },
+          {
+            "event": "Brutus death",
+            "date": "2020-10-12",
+            "precision": "day",
+            "status": "candidate-inferred-from-article-dateline-and-today-wording; review before canonical life-event integration",
+            "recordingDate": false
+          },
+          {
+            "event": "YouTube publication",
+            "date": "2020-10-12T21:24:07-07:00",
+            "status": "verified-publication-only",
+            "recordingDate": false
+          }
+        ],
+        "propertyPlacements": [
+          {
+            "destination": "In Good Paws",
+            "priority": "secondary",
+            "rationale": "Curated gateway card linking to the appropriate personal archive or remembrance context.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The House of Boxer",
+            "priority": "secondary",
+            "rationale": "Personal family video archive; retain the original tone.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "Memento Canis",
+            "priority": "primary",
+            "rationale": "Remembrance and personal history are the supported central themes.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "Noble Beasts",
+            "priority": "secondary",
+            "rationale": "Use an understated family portrait/history presentation; no invented biography.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Dogfather Files",
+            "priority": "conditional",
+            "rationale": "Family archive cross-reference only; avoid comic criminal framing of a tribute.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Urban Pack",
+            "priority": "not-recommended",
+            "rationale": "No supported urban activity or location theme.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "Pack Ops",
+            "priority": "internal-reference-only",
+            "rationale": "Potential future asset-review record, not public editorial placement; workspace is planned.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Leash Library",
+            "priority": "conditional",
+            "rationale": "Personal reflection or archive reading companion; not a training or care instruction source.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Good Dog Gazette",
+            "priority": "conditional",
+            "rationale": "Possible archival remembrance feature; preserve original dates and avoid presenting it as current news.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Hall of Nonsense",
+            "priority": "not-recommended",
+            "rationale": "Remembrance should remain separate from humor.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Forever Pack",
+            "priority": "primary",
+            "rationale": "Explicit remembrance context; preserve subject and source attribution.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "Individual dog portfolios",
+            "priority": "primary",
+            "rationale": "Attach to dog-brutus as a tribute; do not attach dogs merely mentioned in the description.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          }
+        ]
+      },
+      "unresolved": [
+        "Recording dates and individual photo dates are unknown.",
+        "Actual visual subjects and scene-by-scene activity were not reviewed.",
+        "Complete playlist membership is unknown.",
+        "No transcript text retrieved.",
+        "YouTube timestamp is October 12 in its -07:00 offset, October 13 in UTC and America/New_York; preserve the timestamp rather than treating yt-dlp UTC upload date as a contradiction."
+      ],
+      "canonicalIntegrationNotes": [
+        "Do not modify canonical records from this research task.",
+        "Reconcile proposed associations with current records before integration.",
+        "Existing registry orientation is derived from iframe dimensions; propose square 1:1 based on encoded streams.",
+        "Propose dog-brutus association based on directly linked article evidence; canonical video currently has no dog association.",
+        "Source supports remembrance/deceased context; canonical lifeStatus is currently null. Flag for primary-session reconciliation rather than silently changing it."
+      ]
+    },
+    {
+      "videoId": "LvqtQvYUV_w",
+      "existingMediaId": "media-youtube-LvqtQvYUV_w",
+      "sourceMetadata": {
+        "originalTitle": "🐶 A Dog Walking in a World Gone Mad 🌎",
+        "originalSourceUrl": "https://youtube.com/shorts/LvqtQvYUV_w",
+        "canonicalWatchUrl": "https://www.youtube.com/watch?v=LvqtQvYUV_w",
+        "youtubeDeclaredCanonicalUrl": "https://www.youtube.com/shorts/LvqtQvYUV_w",
+        "embedUrl": "https://www.youtube.com/embed/LvqtQvYUV_w",
+        "originalDescription": null,
+        "descriptionStatus": "verified-empty",
+        "channel": {
+          "name": "Jason Feimster",
+          "id": "UCOdWQ2MfEvMCMeJb56zkFfw",
+          "url": "https://www.youtube.com/channel/UCOdWQ2MfEvMCMeJb56zkFfw",
+          "handleUrl": "https://www.youtube.com/@JasonFeimster"
+        },
+        "publicationDate": "2022-11-23T01:16:03-08:00",
+        "uploadDate": "2022-11-23T01:16:03-08:00",
+        "recordingDate": null,
+        "durationSeconds": 30,
+        "durationIso8601": "PT30S",
+        "durationEvidence": {
+          "videoDetailsSeconds": "30",
+          "microformatSeconds": "31",
+          "ytDlpSeconds": 30
+        },
+        "videoFormat": "YouTube Short",
+        "orientation": "portrait",
+        "aspectRatio": "9:16",
+        "streamDimensions": {
+          "width": 720,
+          "height": 1280
+        },
+        "playerEmbedDimensions": {
+          "iframeUrl": "https://www.youtube.com/embed/LvqtQvYUV_w",
+          "width": 405,
+          "height": 720
+        },
+        "oembedDimensions": {
+          "width": 200,
+          "height": 113
+        },
+        "thumbnailUrls": [
+          {
+            "url": "https://i.ytimg.com/vi/LvqtQvYUV_w/hqdefault.jpg?sqp=-oaymwE8CKgBEF5IWvKriqkDLwgBFQAAAAAYACUAAMhCPQCAokN4AfABAfgBzgWAAoAKigIMCAAQARhNIFQoZTAP&rs=AOn4CLCqP_k95CB202i_hIhpgKBbmcpfbw",
+            "width": 168,
+            "height": 94
+          },
+          {
+            "url": "https://i.ytimg.com/vi/LvqtQvYUV_w/hqdefault.jpg?sqp=-oaymwE8CMQBEG5IWvKriqkDLwgBFQAAAAAYACUAAMhCPQCAokN4AfABAfgBzgWAAoAKigIMCAAQARhNIFQoZTAP&rs=AOn4CLDm0lTufUPVWekxw9ibQW4UVmZUSA",
+            "width": 196,
+            "height": 110
+          },
+          {
+            "url": "https://i.ytimg.com/vi/LvqtQvYUV_w/hqdefault.jpg?sqp=-oaymwE9CPYBEIoBSFryq4qpAy8IARUAAAAAGAAlAADIQj0AgKJDeAHwAQH4Ac4FgAKACooCDAgAEAEYTSBUKGUwDw==&rs=AOn4CLCAizlKysf2i96vhljLTaaD4u1-ZA",
+            "width": 246,
+            "height": 138
+          },
+          {
+            "url": "https://i.ytimg.com/vi/LvqtQvYUV_w/hqdefault.jpg?sqp=-oaymwE9CNACELwBSFryq4qpAy8IARUAAAAAGAAlAADIQj0AgKJDeAHwAQH4Ac4FgAKACooCDAgAEAEYTSBUKGUwDw==&rs=AOn4CLA3jae89fBurbbbTcKqWKN83S7lmw",
+            "width": 336,
+            "height": 188
+          },
+          {
+            "url": "https://i.ytimg.com/vi/LvqtQvYUV_w/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4Ac4FgAKACooCDAgAEAEYTSBUKGUwDw==&rs=AOn4CLD6z7g89zbA74RsFBKkprGgR5vUog",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "url": "https://i.ytimg.com/vi/LvqtQvYUV_w/hqdefault.jpg",
+            "width": 480,
+            "height": 360,
+            "source": "oEmbed"
+          }
+        ],
+        "tags": [
+          "Alan watts",
+          "Dog walking",
+          "Fawn boxer dog",
+          "Kingstowne alexandria",
+          "alan watts lecture",
+          "alan watts speech",
+          "best of alan watts",
+          "boxer",
+          "boxer dog",
+          "boxer dog breed",
+          "dog videos",
+          "dog walk",
+          "kingstowne",
+          "kingstowne virginia"
+        ],
+        "hashtags": null,
+        "youtubeCategory": "People & Blogs",
+        "playlistAssociations": null,
+        "captions": [
+          {
+            "language": "en",
+            "label": "English (auto-generated)",
+            "kind": "asr",
+            "status": "track-advertised-text-unavailable",
+            "content": null,
+            "retrievalAttempts": [
+              {
+                "format": "json3",
+                "responseCharacters": 0,
+                "status": "empty-response"
+              },
+              {
+                "format": "vtt",
+                "responseCharacters": 0,
+                "status": "empty-response"
+              }
+            ]
+          }
+        ],
+        "transcript": null,
+        "publicAvailability": "public",
+        "embeddingAllowed": true
+      },
+      "verification": {
+        "checkedOn": "2026-12-06",
+        "status": "verified-core-metadata-with-documented-gaps",
+        "methods": [
+          "public watch-page embedded player JSON",
+          "YouTube oEmbed",
+          "yt-dlp metadata-only --ignore-config --skip-download"
+        ],
+        "playabilityStatus": "OK",
+        "ytDlpAvailability": "public",
+        "ytDlpEmbeddingAllowed": true,
+        "titleAgreesAcrossMethods": true,
+        "streamMetadata": [
+          {
+            "width": 720,
+            "height": 1280,
+            "mimeType": "video/mp4; codecs=\"avc1.64001F\""
+          },
+          {
+            "width": 720,
+            "height": 1280,
+            "mimeType": "video/webm; codecs=\"vp9\""
+          },
+          {
+            "width": 480,
+            "height": 854,
+            "mimeType": "video/mp4; codecs=\"avc1.4D401F\""
+          },
+          {
+            "width": 480,
+            "height": 854,
+            "mimeType": "video/webm; codecs=\"vp9\""
+          },
+          {
+            "width": 360,
+            "height": 640,
+            "mimeType": "video/mp4; codecs=\"avc1.4D401E\""
+          },
+          {
+            "width": 360,
+            "height": 640,
+            "mimeType": "video/webm; codecs=\"vp9\""
+          },
+          {
+            "width": 240,
+            "height": 426,
+            "mimeType": "video/mp4; codecs=\"avc1.4D4015\""
+          },
+          {
+            "width": 240,
+            "height": 426,
+            "mimeType": "video/webm; codecs=\"vp9\""
+          },
+          {
+            "width": 144,
+            "height": 256,
+            "mimeType": "video/mp4; codecs=\"avc1.4D400C\""
+          },
+          {
+            "width": 144,
+            "height": 256,
+            "mimeType": "video/webm; codecs=\"vp9\""
+          }
+        ],
+        "orientationBasis": "Encoded stream dimensions corroborated by yt-dlp; player iframe and thumbnail dimensions are not video aspect ratio.",
+        "captionStatus": "advertised-tracks-inspected",
+        "playlistStatus": "Unknown; standalone URLs and metadata extraction do not establish all playlist memberships.",
+        "playbackTested": false,
+        "visualContentReviewed": false,
+        "apiUsed": false,
+        "limitations": [
+          "No video or audio files downloaded.",
+          "Metadata availability and embed permission verified; actual playback not tested.",
+          "No recording date established.",
+          "No complete channel playlist enumeration performed.",
+          "yt-dlp installed version 2026.07.04 emitted age warning; not updated."
+        ]
+      },
+      "sources": [
+        {
+          "id": "watch",
+          "url": "https://www.youtube.com/watch?v=LvqtQvYUV_w",
+          "method": "HTTP GET + ytInitialPlayerResponse parsing",
+          "status": "retrieved"
+        },
+        {
+          "id": "oembed",
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=LvqtQvYUV_w&format=json",
+          "method": "HTTP GET JSON",
+          "status": "retrieved"
+        },
+        {
+          "id": "yt-dlp",
+          "url": "https://www.youtube.com/watch?v=LvqtQvYUV_w",
+          "method": "metadata-only extraction",
+          "status": "retrieved"
+        },
+        {
+          "id": "local-context",
+          "paths": [
+            "shared/data/media.json",
+            "shared/data/dogs.json",
+            "shared/data/stories.json",
+            "shared/data/collections.json",
+            "shared/data/timelines.json",
+            "registries/properties.json"
+          ],
+          "method": "read-only reference",
+          "status": "inspected; no modifications"
+        },
+        {
+          "id": "owner-confirmation-phase-02e",
+          "method": "Owner confirmation in Phase 02E instructions",
+          "status": "confirmed",
+          "supports": [
+            "dog association"
+          ]
+        }
+      ],
+      "supportedContent": {
+        "basis": "Original title, description, tags and linked article where stated; no full audiovisual review.",
+        "associatedDogs": [
+          {
+            "dogId": "dog-hercules",
+            "role": "featured dog",
+            "status": "owner-confirmed",
+            "evidence": "Owner explicitly confirmed Hercules is the dog featured in this video.",
+            "sourceRefs": [
+              "owner-confirmation-phase-02e"
+            ]
+          }
+        ],
+        "peopleAppearing": null,
+        "peopleNotes": "Jason Feimster is the verified channel author; authorship does not establish visual appearance. Alan Watts search tags do not establish visual appearance or independently verify narration.",
+        "activities": [
+          {
+            "activity": "dog walking",
+            "basis": "original title and tags",
+            "visualVerification": false
+          }
+        ],
+        "events": null,
+        "locations": [
+          {
+            "name": "Kingstowne / Alexandria, Virginia",
+            "role": "tagged location candidate",
+            "status": "source-tags-only; filming location unverified"
+          }
+        ],
+        "relevantMemories": null,
+        "originalHumorOrCaptions": {
+          "text": "🐶 A Dog Walking in a World Gone Mad 🌎",
+          "context": "Original reflective title; not a verified on-screen caption or evidence of comic action.",
+          "sourceRef": "watch"
+        },
+        "articleRelationships": null
+      },
+      "editorialRecommendations": {
+        "status": "generated-proposals-not-source-metadata",
+        "shortDisplayTitle": "A Dog Walking in a World Gone Mad",
+        "conciseDescription": "A dog walk featuring Hercules.",
+        "suggestedCaption": "A dog walk in a world gone mad.",
+        "searchKeywords": [
+          "dog walking",
+          "boxer",
+          "everyday life",
+          "reflection"
+        ],
+        "contentCategories": [
+          "daily life",
+          "dog walking",
+          "reflection"
+        ],
+        "recommendedDogIds": [
+          "dog-hercules"
+        ],
+        "mentionedDogIds": null,
+        "collections": [
+          {
+            "id": "collection-life-in-pictures",
+            "status": "existing-concept-collection; proposed association"
+          }
+        ],
+        "additionalCollectionCandidates": [
+          {
+            "id": "collection-the-four-legged-philosophers",
+            "condition": "Review actual narration before associating; tags mention Alan Watts."
+          }
+        ],
+        "timelineAssociations": [
+          {
+            "event": "YouTube publication",
+            "date": "2022-11-23T01:16:03-08:00",
+            "status": "verified-publication-only",
+            "recordingDate": false
+          }
+        ],
+        "propertyPlacements": [
+          {
+            "destination": "In Good Paws",
+            "priority": "secondary",
+            "rationale": "Curated gateway card linking to the appropriate personal archive or remembrance context.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The House of Boxer",
+            "priority": "primary",
+            "rationale": "Personal family video archive; retain the original tone.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "Memento Canis",
+            "priority": "secondary",
+            "rationale": "Reflection collection, conditional on reviewing the actual audio.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "Noble Beasts",
+            "priority": "secondary",
+            "rationale": "Use an understated family portrait/history presentation; no invented biography.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Dogfather Files",
+            "priority": "conditional",
+            "rationale": "Possible everyday family dossier entry with owner-confirmed Hercules association.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Urban Pack",
+            "priority": "primary",
+            "rationale": "Walking theme fits; Kingstowne location is only a tag-based candidate.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "Pack Ops",
+            "priority": "internal-reference-only",
+            "rationale": "Potential future asset-review record, not public editorial placement; workspace is planned.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Leash Library",
+            "priority": "conditional",
+            "rationale": "Personal reflection or archive reading companion; not a training or care instruction source.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Good Dog Gazette",
+            "priority": "conditional",
+            "rationale": "Possible everyday-life column after content review; not location reporting.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Hall of Nonsense",
+            "priority": "not-recommended",
+            "rationale": "Title alone does not establish humorous video content.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Forever Pack",
+            "priority": "not-recommended",
+            "rationale": "No evidence this is remembrance content.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "Individual dog portfolios",
+            "priority": "primary",
+            "rationale": "Owner confirmed Hercules is the featured dog.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          }
+        ]
+      },
+      "unresolved": [
+        "Recording dates and individual photo dates are unknown.",
+        "Actual visual subjects and scene-by-scene activity were not reviewed.",
+        "Complete playlist membership is unknown.",
+        "No transcript text retrieved.",
+        "Description is verified empty.",
+        "Duration differs: videoDetails and yt-dlp say 30 seconds; microformat says 31.",
+        "Alan Watts appears in tags only; narration attribution and exact words are unverified.",
+        "Filming location is not verified."
+      ],
+      "canonicalIntegrationNotes": [
+        "Do not modify canonical records from this research task.",
+        "Reconcile proposed associations with current records before integration."
+      ]
+    },
+    {
+      "videoId": "z75IeZ5Hz4Y",
+      "existingMediaId": "media-youtube-z75IeZ5Hz4Y",
+      "sourceMetadata": {
+        "originalTitle": "Cookie \"The Princess\" - Forever in Our Hearts",
+        "originalSourceUrl": "https://youtu.be/z75IeZ5Hz4Y",
+        "canonicalWatchUrl": "https://www.youtube.com/watch?v=z75IeZ5Hz4Y",
+        "youtubeDeclaredCanonicalUrl": "https://www.youtube.com/watch?v=z75IeZ5Hz4Y",
+        "embedUrl": "https://www.youtube.com/embed/z75IeZ5Hz4Y",
+        "originalDescription": "Rescued Cookie, a fawn boxer in Sept. 2009 from Animal Welfare League of Arlington, VA. \n\nShe left this world after suffering a massive stroke on Jan. 4th, 2015. She will be missed. This video is some of the pictures I have collected on my iPhoto album over the years. \n\nI created this video with the YouTube Slideshow Creator (http://www.youtube.com/upload)",
+        "descriptionStatus": "retrieved-verbatim",
+        "channel": {
+          "name": "Jason Feimster",
+          "id": "UCOdWQ2MfEvMCMeJb56zkFfw",
+          "url": "https://www.youtube.com/channel/UCOdWQ2MfEvMCMeJb56zkFfw",
+          "handleUrl": "https://www.youtube.com/@JasonFeimster"
+        },
+        "publicationDate": "2015-01-12T15:26:31-08:00",
+        "uploadDate": "2015-01-12T15:26:31-08:00",
+        "recordingDate": null,
+        "durationSeconds": 104,
+        "durationIso8601": "PT104S",
+        "durationEvidence": {
+          "videoDetailsSeconds": "104",
+          "microformatSeconds": "105",
+          "ytDlpSeconds": 104
+        },
+        "videoFormat": "YouTube video",
+        "orientation": "landscape",
+        "aspectRatio": "4:3",
+        "streamDimensions": {
+          "width": 1440,
+          "height": 1080
+        },
+        "playerEmbedDimensions": {
+          "iframeUrl": "https://www.youtube.com/embed/z75IeZ5Hz4Y",
+          "width": 960,
+          "height": 720
+        },
+        "oembedDimensions": {
+          "width": 200,
+          "height": 150
+        },
+        "thumbnailUrls": [
+          {
+            "url": "https://i.ytimg.com/vi/z75IeZ5Hz4Y/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLAC6iDr8u_N39AcPMuzNHSpZpqQhA",
+            "width": 168,
+            "height": 94
+          },
+          {
+            "url": "https://i.ytimg.com/vi/z75IeZ5Hz4Y/hqdefault.jpg?sqp=-oaymwEiCMQBEG5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLDkVA_cuY3xVk5uPI8cE11pgzddUA",
+            "width": 196,
+            "height": 110
+          },
+          {
+            "url": "https://i.ytimg.com/vi/z75IeZ5Hz4Y/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBixNN8f53Fi6wdN64Lox6WjRTrKA",
+            "width": 246,
+            "height": 138
+          },
+          {
+            "url": "https://i.ytimg.com/vi/z75IeZ5Hz4Y/hqdefault.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBNwBhZfMvpoUIPWko9o-CqFw5k4g",
+            "width": 336,
+            "height": 188
+          },
+          {
+            "url": "https://i.ytimg.com/vi/z75IeZ5Hz4Y/maxresdefault.jpg",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "url": "https://i.ytimg.com/vi/z75IeZ5Hz4Y/hqdefault.jpg",
+            "width": 480,
+            "height": 360,
+            "source": "oEmbed"
+          }
+        ],
+        "tags": [
+          "Dog (Domesticated Animal)",
+          "Boxer (Animal Breed)",
+          "Memory (Quotation Subject)",
+          "Pet Memorial",
+          "Loss of Pet",
+          "Man’s Best Friend"
+        ],
+        "hashtags": null,
+        "youtubeCategory": "People & Blogs",
+        "playlistAssociations": null,
+        "captions": null,
+        "transcript": null,
+        "publicAvailability": "public",
+        "embeddingAllowed": true
+      },
+      "verification": {
+        "checkedOn": "2026-12-06",
+        "status": "verified-core-metadata-with-documented-gaps",
+        "methods": [
+          "public watch-page embedded player JSON",
+          "YouTube oEmbed",
+          "yt-dlp metadata-only --ignore-config --skip-download"
+        ],
+        "playabilityStatus": "OK",
+        "ytDlpAvailability": "public",
+        "ytDlpEmbeddingAllowed": true,
+        "titleAgreesAcrossMethods": true,
+        "streamMetadata": [
+          {
+            "width": 1440,
+            "height": 1080,
+            "mimeType": "video/mp4; codecs=\"avc1.640028\""
+          },
+          {
+            "width": 480,
+            "height": 360,
+            "mimeType": "video/mp4; codecs=\"avc1.4D401E\""
+          }
+        ],
+        "orientationBasis": "Encoded stream dimensions corroborated by yt-dlp; player iframe and thumbnail dimensions are not video aspect ratio.",
+        "captionStatus": "no-tracks-advertised-by-watch-page-or-yt-dlp",
+        "playlistStatus": "Unknown; standalone URLs and metadata extraction do not establish all playlist memberships.",
+        "playbackTested": false,
+        "visualContentReviewed": false,
+        "apiUsed": false,
+        "limitations": [
+          "No video or audio files downloaded.",
+          "Metadata availability and embed permission verified; actual playback not tested.",
+          "No recording date established.",
+          "No complete channel playlist enumeration performed.",
+          "yt-dlp installed version 2026.07.04 emitted age warning; not updated."
+        ]
+      },
+      "sources": [
+        {
+          "id": "watch",
+          "url": "https://www.youtube.com/watch?v=z75IeZ5Hz4Y",
+          "method": "HTTP GET + ytInitialPlayerResponse parsing",
+          "status": "retrieved"
+        },
+        {
+          "id": "oembed",
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=z75IeZ5Hz4Y&format=json",
+          "method": "HTTP GET JSON",
+          "status": "retrieved"
+        },
+        {
+          "id": "yt-dlp",
+          "url": "https://www.youtube.com/watch?v=z75IeZ5Hz4Y",
+          "method": "metadata-only extraction",
+          "status": "retrieved"
+        },
+        {
+          "id": "local-context",
+          "paths": [
+            "shared/data/media.json",
+            "shared/data/dogs.json",
+            "shared/data/stories.json",
+            "shared/data/collections.json",
+            "shared/data/timelines.json",
+            "registries/properties.json"
+          ],
+          "method": "read-only reference",
+          "status": "inspected; no modifications"
+        }
+      ],
+      "supportedContent": {
+        "basis": "Original title, description, tags and linked article where stated; no full audiovisual review.",
+        "associatedDogs": [
+          {
+            "dogId": "dog-cookie",
+            "role": "tribute subject",
+            "status": "source-supported",
+            "evidence": "Original title explicitly names Cookie; description identifies her as a fawn boxer.",
+            "sourceRefs": [
+              "watch"
+            ]
+          }
+        ],
+        "peopleAppearing": null,
+        "peopleNotes": "No person appearing in the video was identified. Channel authorship does not establish visual appearance.",
+        "activities": [
+          {
+            "activity": "photo slideshow",
+            "basis": "original description",
+            "visualVerification": false
+          }
+        ],
+        "events": [
+          {
+            "event": "Cookie rescued from Animal Welfare League of Arlington, VA",
+            "date": "2009-09",
+            "precision": "month",
+            "status": "explicit-owner-description",
+            "recordingDate": false
+          },
+          {
+            "event": "Cookie died following a massive stroke",
+            "date": "2015-01-04",
+            "precision": "day",
+            "status": "explicit-owner-description; medical cause is owner-reported",
+            "recordingDate": false
+          }
+        ],
+        "locations": [
+          {
+            "name": "Animal Welfare League of Arlington, VA",
+            "role": "rescue organization/location named in owner description",
+            "status": "source-described; not a recording location"
+          }
+        ],
+        "relevantMemories": [
+          "Owner describes photographs collected in an iPhoto album over the years."
+        ],
+        "originalHumorOrCaptions": null,
+        "articleRelationships": null
+      },
+      "editorialRecommendations": {
+        "status": "generated-proposals-not-source-metadata",
+        "shortDisplayTitle": "Cookie, Forever in Our Hearts",
+        "conciseDescription": "A memorial slideshow remembering Cookie, identified in the original description as a rescued fawn boxer.",
+        "suggestedCaption": "Remembering Cookie, “The Princess.”",
+        "searchKeywords": [
+          "Cookie",
+          "The Princess",
+          "boxer",
+          "memorial",
+          "rescue history"
+        ],
+        "contentCategories": [
+          "remembrance",
+          "personal history",
+          "slideshow"
+        ],
+        "recommendedDogIds": [
+          "dog-cookie"
+        ],
+        "mentionedDogIds": null,
+        "collections": [
+          {
+            "id": "collection-life-in-pictures",
+            "status": "existing-concept-collection; proposed association"
+          },
+          {
+            "id": "collection-the-forever-pack",
+            "status": "existing-concept-collection; proposed association"
+          }
+        ],
+        "additionalCollectionCandidates": [
+          {
+            "id": "collection-the-dogs-that-made-me",
+            "condition": "Optional personal history curation, not an existing canonical link."
+          }
+        ],
+        "timelineAssociations": [
+          {
+            "event": "Cookie rescued from Animal Welfare League of Arlington, VA",
+            "date": "2009-09",
+            "precision": "month",
+            "status": "explicit-owner-description",
+            "recordingDate": false
+          },
+          {
+            "event": "Cookie died following a massive stroke",
+            "date": "2015-01-04",
+            "precision": "day",
+            "status": "explicit-owner-description; medical cause is owner-reported",
+            "recordingDate": false
+          },
+          {
+            "event": "YouTube publication",
+            "date": "2015-01-12T15:26:31-08:00",
+            "status": "verified-publication-only",
+            "recordingDate": false
+          }
+        ],
+        "propertyPlacements": [
+          {
+            "destination": "In Good Paws",
+            "priority": "secondary",
+            "rationale": "Curated gateway card linking to the appropriate personal archive or remembrance context.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The House of Boxer",
+            "priority": "secondary",
+            "rationale": "Personal family video archive; retain the original tone.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "Memento Canis",
+            "priority": "primary",
+            "rationale": "Remembrance and personal history are the supported central themes.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "Noble Beasts",
+            "priority": "secondary",
+            "rationale": "Use an understated family portrait/history presentation; no invented biography.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Dogfather Files",
+            "priority": "conditional",
+            "rationale": "Family archive cross-reference only; avoid comic criminal framing of a tribute.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Urban Pack",
+            "priority": "not-recommended",
+            "rationale": "No supported urban activity or location theme.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "Pack Ops",
+            "priority": "internal-reference-only",
+            "rationale": "Potential future asset-review record, not public editorial placement; workspace is planned.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Leash Library",
+            "priority": "conditional",
+            "rationale": "Personal reflection or archive reading companion; not a training or care instruction source.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Good Dog Gazette",
+            "priority": "conditional",
+            "rationale": "Possible archival remembrance feature; preserve original dates and avoid presenting it as current news.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Hall of Nonsense",
+            "priority": "not-recommended",
+            "rationale": "Remembrance should remain separate from humor.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Forever Pack",
+            "priority": "primary",
+            "rationale": "Explicit remembrance context; preserve subject and source attribution.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "Individual dog portfolios",
+            "priority": "primary",
+            "rationale": "Attach to dog-cookie as a tribute; do not attach dogs merely mentioned in the description.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          }
+        ]
+      },
+      "unresolved": [
+        "Recording dates and individual photo dates are unknown.",
+        "Actual visual subjects and scene-by-scene activity were not reviewed.",
+        "Complete playlist membership is unknown.",
+        "No transcript text retrieved."
+      ],
+      "canonicalIntegrationNotes": [
+        "Do not modify canonical records from this research task.",
+        "Reconcile proposed associations with current records before integration.",
+        "Source supports remembrance/deceased context; canonical lifeStatus is currently null. Flag for primary-session reconciliation rather than silently changing it."
+      ]
+    },
+    {
+      "videoId": "dCV2xG6L5Ak",
+      "existingMediaId": "media-youtube-dCV2xG6L5Ak",
+      "sourceMetadata": {
+        "originalTitle": "The Loss of Another Four-Legged Friend’s Love",
+        "originalSourceUrl": "https://youtu.be/dCV2xG6L5Ak",
+        "canonicalWatchUrl": "https://www.youtube.com/watch?v=dCV2xG6L5Ak",
+        "youtubeDeclaredCanonicalUrl": "https://www.youtube.com/watch?v=dCV2xG6L5Ak",
+        "embedUrl": "https://www.youtube.com/embed/dCV2xG6L5Ak",
+        "originalDescription": "Every love story ends in loss. The deeper the love, the more painful the loss. This is a feature not a bug. It’s all worth it.\n\nFor the animals who live among us and and for those who have passed on. Their spirits are never far from our hearts.\n\nTo my late #CocoTheBoxer, I do not know why life dealt you the cards it did. If the saying “the good die young” bears any truth, then you proved divine.\n\nI am forever grateful that the time you were here among the living, I had the distinct honor and privilege to share it with you.\n\nYou remain the sweetest canine I’ve ever had the good fortune of befriending. It is your friendship I miss most, and in recognizing it’s absence causes death’s cold sting to feel so real even now.\n\nFarewell, Master, yet not farewell,\nWhere I go, ye too shall dwell.\nI am gone, before your face,\nA moment’s time, a little space.\nWhen ye come where I have stepped\nYe will wonder why ye wept.\n - After Death by Edwin Arnold\n\nOh! One more thing.\n\n#GingerTheBoxer wanted me to tell you that while you’re at that next place just this side Heaven called Rainbow Ridge, not to spend your time worrying about us.\n\nYou just go rest high on that mountain, she will take it from here. She promises the fam remains in good hands (she said “paws” but I’m paraphrasing).\n\nSay hello to Brutus and Cookie!\n\nP.S. I love you.",
+        "descriptionStatus": "retrieved-verbatim",
+        "channel": {
+          "name": "Jason Feimster",
+          "id": "UCOdWQ2MfEvMCMeJb56zkFfw",
+          "url": "https://www.youtube.com/channel/UCOdWQ2MfEvMCMeJb56zkFfw",
+          "handleUrl": "https://www.youtube.com/@JasonFeimster"
+        },
+        "publicationDate": "2021-12-05T11:55:22-08:00",
+        "uploadDate": "2021-12-05T11:55:22-08:00",
+        "recordingDate": null,
+        "durationSeconds": 346,
+        "durationIso8601": "PT346S",
+        "durationEvidence": {
+          "videoDetailsSeconds": "346",
+          "microformatSeconds": "346",
+          "ytDlpSeconds": 346
+        },
+        "videoFormat": "YouTube video",
+        "orientation": "square",
+        "aspectRatio": "1:1",
+        "streamDimensions": {
+          "width": 720,
+          "height": 720
+        },
+        "playerEmbedDimensions": {
+          "iframeUrl": "https://www.youtube.com/embed/dCV2xG6L5Ak",
+          "width": 960,
+          "height": 720
+        },
+        "oembedDimensions": {
+          "width": 200,
+          "height": 150
+        },
+        "thumbnailUrls": [
+          {
+            "url": "https://i.ytimg.com/vi/dCV2xG6L5Ak/hqdefault.jpg?sqp=-oaymwE8CKgBEF5IWvKriqkDLwgBFQAAAAAYASUAAMhCPQCAokN4AfABAfgB3gOAAuADigIMCAAQARhlIFYoUzAP&rs=AOn4CLAPY5OKgI_o9mXPMJkQ9fYP97q6oA",
+            "width": 168,
+            "height": 94
+          },
+          {
+            "url": "https://i.ytimg.com/vi/dCV2xG6L5Ak/hqdefault.jpg?sqp=-oaymwE8CMQBEG5IWvKriqkDLwgBFQAAAAAYASUAAMhCPQCAokN4AfABAfgB3gOAAuADigIMCAAQARhlIFYoUzAP&rs=AOn4CLA7Ke2le3rwznHJ1byfFLrkuBE6uA",
+            "width": 196,
+            "height": 110
+          },
+          {
+            "url": "https://i.ytimg.com/vi/dCV2xG6L5Ak/hqdefault.jpg?sqp=-oaymwE9CPYBEIoBSFryq4qpAy8IARUAAAAAGAElAADIQj0AgKJDeAHwAQH4Ad4DgALgA4oCDAgAEAEYZSBWKFMwDw==&rs=AOn4CLCnaHOYP5WlVcy8gOBC91bcIFKDPQ",
+            "width": 246,
+            "height": 138
+          },
+          {
+            "url": "https://i.ytimg.com/vi/dCV2xG6L5Ak/hqdefault.jpg?sqp=-oaymwE9CNACELwBSFryq4qpAy8IARUAAAAAGAElAADIQj0AgKJDeAHwAQH4Ad4DgALgA4oCDAgAEAEYZSBWKFMwDw==&rs=AOn4CLAp1Y8Dd27IH45O_FxIsfx9LfjhKw",
+            "width": 336,
+            "height": 188
+          },
+          {
+            "url": "https://i.ytimg.com/vi/dCV2xG6L5Ak/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHeA4AC4AOKAgwIABABGGUgVihTMA8=&rs=AOn4CLAEroMI-DYxZQ_Rfbi1FxWB6zlQfg",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "url": "https://i.ytimg.com/vi/dCV2xG6L5Ak/hqdefault.jpg",
+            "width": 480,
+            "height": 360,
+            "source": "oEmbed"
+          }
+        ],
+        "tags": [
+          "Rainbow Ridge",
+          "Pet Loss",
+          "Mourning",
+          "Death of a Pet",
+          "Boxer Dog",
+          "White Boxer",
+          "#CocoTheBoxer",
+          "Family Pet",
+          "Loss of Pet"
+        ],
+        "hashtags": [
+          "#CocoTheBoxer",
+          "#GingerTheBoxer"
+        ],
+        "youtubeCategory": "Pets & Animals",
+        "playlistAssociations": null,
+        "captions": [
+          {
+            "language": "es",
+            "label": "Spanish (auto-generated)",
+            "kind": "asr",
+            "status": "track-advertised-text-unavailable",
+            "content": null,
+            "retrievalAttempts": [
+              {
+                "format": "json3",
+                "responseCharacters": 0,
+                "status": "empty-response"
+              },
+              {
+                "format": "vtt",
+                "responseCharacters": 0,
+                "status": "empty-response"
+              }
+            ]
+          }
+        ],
+        "transcript": null,
+        "publicAvailability": "public",
+        "embeddingAllowed": true
+      },
+      "verification": {
+        "checkedOn": "2026-12-06",
+        "status": "verified-core-metadata-with-documented-gaps",
+        "methods": [
+          "public watch-page embedded player JSON",
+          "YouTube oEmbed",
+          "yt-dlp metadata-only --ignore-config --skip-download"
+        ],
+        "playabilityStatus": "OK",
+        "ytDlpAvailability": "public",
+        "ytDlpEmbeddingAllowed": true,
+        "titleAgreesAcrossMethods": true,
+        "streamMetadata": [
+          {
+            "width": 720,
+            "height": 720,
+            "mimeType": "video/mp4; codecs=\"avc1.4D401F\""
+          },
+          {
+            "width": 360,
+            "height": 360,
+            "mimeType": "video/mp4; codecs=\"avc1.4D4015\""
+          },
+          {
+            "width": 360,
+            "height": 360,
+            "mimeType": "video/webm; codecs=\"vp9\""
+          },
+          {
+            "width": 144,
+            "height": 144,
+            "mimeType": "video/mp4; codecs=\"avc1.4D400B\""
+          }
+        ],
+        "orientationBasis": "Encoded stream dimensions corroborated by yt-dlp; player iframe and thumbnail dimensions are not video aspect ratio.",
+        "captionStatus": "advertised-tracks-inspected",
+        "playlistStatus": "Unknown; standalone URLs and metadata extraction do not establish all playlist memberships.",
+        "playbackTested": false,
+        "visualContentReviewed": false,
+        "apiUsed": false,
+        "limitations": [
+          "No video or audio files downloaded.",
+          "Metadata availability and embed permission verified; actual playback not tested.",
+          "No recording date established.",
+          "No complete channel playlist enumeration performed.",
+          "yt-dlp installed version 2026.07.04 emitted age warning; not updated."
+        ]
+      },
+      "sources": [
+        {
+          "id": "watch",
+          "url": "https://www.youtube.com/watch?v=dCV2xG6L5Ak",
+          "method": "HTTP GET + ytInitialPlayerResponse parsing",
+          "status": "retrieved"
+        },
+        {
+          "id": "oembed",
+          "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=dCV2xG6L5Ak&format=json",
+          "method": "HTTP GET JSON",
+          "status": "retrieved"
+        },
+        {
+          "id": "yt-dlp",
+          "url": "https://www.youtube.com/watch?v=dCV2xG6L5Ak",
+          "method": "metadata-only extraction",
+          "status": "retrieved"
+        },
+        {
+          "id": "article",
+          "url": "https://fthustler.wordpress.com/2021/11/18/the-loss-of-another-dogs-love/",
+          "method": "Public HTTP GET; article text and embedded video ID inspected",
+          "status": "retrieved",
+          "supports": [
+            "dog association",
+            "existing story relationship",
+            "article publication date"
+          ]
+        },
+        {
+          "id": "local-context",
+          "paths": [
+            "shared/data/media.json",
+            "shared/data/dogs.json",
+            "shared/data/stories.json",
+            "shared/data/collections.json",
+            "shared/data/timelines.json",
+            "registries/properties.json"
+          ],
+          "method": "read-only reference",
+          "status": "inspected; no modifications"
+        }
+      ],
+      "supportedContent": {
+        "basis": "Original title, description, tags and linked article where stated; no full audiovisual review.",
+        "associatedDogs": [
+          {
+            "dogId": "dog-coco",
+            "role": "tribute subject",
+            "status": "source-supported",
+            "evidence": "Description addresses late #CocoTheBoxer. The matching article directly embeds dCV2xG6L5Ak.",
+            "sourceRefs": [
+              "watch"
+            ]
+          }
+        ],
+        "peopleAppearing": null,
+        "peopleNotes": "No person appearing in the video was identified. Channel authorship does not establish visual appearance.",
+        "activities": null,
+        "events": [
+          {
+            "event": "Coco remembrance article publication",
+            "date": "2021-11-18",
+            "precision": "day",
+            "status": "source-verified-publication",
+            "recordingDate": false
+          }
+        ],
+        "locations": null,
+        "relevantMemories": [
+          "Description remembers Coco’s friendship and sweetness.",
+          "Ginger, Brutus and Cookie are mentioned in the text; this does not establish their visual appearance."
+        ],
+        "originalHumorOrCaptions": {
+          "text": "paws",
+          "context": "Affectionate wordplay attributed to Ginger in the description, within a memorial tribute. Not a reason to classify the whole video as comedy.",
+          "sourceRef": "watch"
+        },
+        "articleRelationships": [
+          {
+            "storyId": "story-03",
+            "url": "https://fthustler.wordpress.com/2021/11/18/the-loss-of-another-dogs-love/",
+            "status": "verified-direct-video-embed",
+            "evidence": "Description addresses late #CocoTheBoxer. The matching article directly embeds dCV2xG6L5Ak."
+          }
+        ]
+      },
+      "editorialRecommendations": {
+        "status": "generated-proposals-not-source-metadata",
+        "shortDisplayTitle": "Remembering Coco",
+        "conciseDescription": "A personal tribute to Coco, with reflections on friendship, loss, and the wider canine family.",
+        "suggestedCaption": "For Coco, with love and gratitude.",
+        "searchKeywords": [
+          "Coco",
+          "CocoTheBoxer",
+          "friendship",
+          "pet loss",
+          "remembrance"
+        ],
+        "contentCategories": [
+          "remembrance",
+          "personal essay",
+          "tribute"
+        ],
+        "recommendedDogIds": [
+          "dog-coco"
+        ],
+        "mentionedDogIds": [
+          "dog-ginger",
+          "dog-brutus",
+          "dog-cookie"
+        ],
+        "collections": [
+          {
+            "id": "collection-life-in-pictures",
+            "status": "existing-concept-collection; proposed association"
+          },
+          {
+            "id": "collection-the-forever-pack",
+            "status": "existing-concept-collection; proposed association"
+          }
+        ],
+        "additionalCollectionCandidates": [
+          {
+            "id": "collection-the-dogs-that-made-me",
+            "condition": "Optional personal history curation, not an existing canonical link."
+          }
+        ],
+        "timelineAssociations": [
+          {
+            "event": "Coco remembrance article publication",
+            "date": "2021-11-18",
+            "precision": "day",
+            "status": "source-verified-publication",
+            "recordingDate": false
+          },
+          {
+            "event": "YouTube publication",
+            "date": "2021-12-05T11:55:22-08:00",
+            "status": "verified-publication-only",
+            "recordingDate": false
+          }
+        ],
+        "propertyPlacements": [
+          {
+            "destination": "In Good Paws",
+            "priority": "secondary",
+            "rationale": "Curated gateway card linking to the appropriate personal archive or remembrance context.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The House of Boxer",
+            "priority": "secondary",
+            "rationale": "Personal family video archive; retain the original tone.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "Memento Canis",
+            "priority": "primary",
+            "rationale": "Remembrance and personal history are the supported central themes.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "Noble Beasts",
+            "priority": "secondary",
+            "rationale": "Use an understated family portrait/history presentation; no invented biography.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Dogfather Files",
+            "priority": "conditional",
+            "rationale": "Family archive cross-reference only; avoid comic criminal framing of a tribute.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Urban Pack",
+            "priority": "not-recommended",
+            "rationale": "No supported urban activity or location theme.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "Pack Ops",
+            "priority": "internal-reference-only",
+            "rationale": "Potential future asset-review record, not public editorial placement; workspace is planned.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Leash Library",
+            "priority": "conditional",
+            "rationale": "Personal reflection or archive reading companion; not a training or care instruction source.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Good Dog Gazette",
+            "priority": "conditional",
+            "rationale": "Possible archival remembrance feature; preserve original dates and avoid presenting it as current news.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Hall of Nonsense",
+            "priority": "not-recommended",
+            "rationale": "Remembrance should remain separate from humor.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "The Forever Pack",
+            "priority": "primary",
+            "rationale": "Explicit remembrance context; preserve subject and source attribution.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          },
+          {
+            "destination": "Individual dog portfolios",
+            "priority": "primary",
+            "rationale": "Attach to dog-coco as a tribute; do not attach dogs merely mentioned in the description.",
+            "implementationStatus": "recommendation-only; does not assert a completed route"
+          }
+        ]
+      },
+      "unresolved": [
+        "Recording dates and individual photo dates are unknown.",
+        "Actual visual subjects and scene-by-scene activity were not reviewed.",
+        "Complete playlist membership is unknown.",
+        "No transcript text retrieved.",
+        "Spanish automatic caption track is advertised; do not infer spoken language from ASR metadata.",
+        "Death date not specified; November 18 article date and December 5 upload date are not recording or death dates."
+      ],
+      "canonicalIntegrationNotes": [
+        "Do not modify canonical records from this research task.",
+        "Reconcile proposed associations with current records before integration.",
+        "Existing registry orientation is derived from iframe dimensions; propose square 1:1 based on encoded streams.",
+        "Source supports remembrance/deceased context; canonical lifeStatus is currently null. Flag for primary-session reconciliation rather than silently changing it."
+      ]
+    }
+  ]
+}
