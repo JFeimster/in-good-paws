@@ -590,10 +590,10 @@ body:has(.riot-home) .footer-bottom span:nth-child(2)::after {
 .riot-dog-sticker { border-radius: 0; background: transparent; border: 0; box-shadow: none; color: var(--ink); text-shadow: 2px 2px var(--cream); }
 .riot-traits span { border-radius: 999px; }
 @media (min-width: 1250px) {
-  .riot-pack { display: grid; grid-template-columns: minmax(165px, 1.1fr) minmax(0, 5fr); gap: 16px; align-items: stretch; }
-  .riot-pack-heading { display: block; margin: 0; }
-  .riot-pack-heading h2 { font-family: Impact, 'Arial Black', sans-serif; font-size: clamp(38px,4vw,64px); line-height: .9; }
-  .riot-pack-heading p { max-width: 230px; }
+  .riot-pack { display: grid; grid-template-columns: minmax(190px, 22%) minmax(0, 1fr); gap: 16px; align-items: stretch; }
+  .riot-pack-heading { display: block; min-width: 0; margin: 0; }
+  .riot-pack-heading h2 { font-family: Impact, 'Arial Black', sans-serif; font-size: clamp(34px,3.2vw,52px); line-height: .9; overflow-wrap: anywhere; transform: rotate(-1deg); }
+  .riot-pack-heading p { max-width: 230px; font-size: 14px; }
   .riot-pack-grid { align-items: stretch; }
   .riot-dog h3 { font-size: clamp(25px, 2.3vw, 38px); }
   .riot-traits span { padding: 4px; font-size: 10px; }
