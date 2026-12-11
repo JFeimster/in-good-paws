@@ -1,6 +1,6 @@
 import {imageCard,videoCard} from '../../../shared/components/galleries/media.mjs';
 import { escapeHtml as e, safeHttpUrl } from '../../../shared/utilities/public-content.mjs';
-import { dogs, media, portrait, dogRoute, storyRoute, route, base, isIllustrative, relatedStories } from '../templates/content.mjs';
+import { dogs, media, stories, portrait, dogRoute, storyRoute, route, base, isIllustrative, relatedStories } from '../templates/content.mjs';
 
 export const arrow = '<svg class="ui-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M5 11 11 5M5 5h6v6"/></svg>';
 export const crown = '<svg viewBox="0 0 100 75" fill="none" aria-hidden="true"><path d="M13 58 7 18l26 21L48 5l18 31 26-22-8 44ZM16 69l64-1" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></svg>';
@@ -39,8 +39,36 @@ export function filters({ name, placeholder = 'Search the archive', categories =
   return `<form class="filters" role="search" data-filter-form><div class="filter-search"><label for="${e(name)}-search">${e(name)}</label><input id="${e(name)}-search" name="${e(query)}" type="search" placeholder="${e(placeholder)}" autocomplete="off"></div>${categories.length ? `<div class="filter-select"><label for="${e(name)}-category">Show</label><select id="${e(name)}-category" name="category"><option value="all">Everything</option>${categories.map(c => `<option value="${e(c.value)}">${e(c.label)}</option>`).join('')}</select></div>` : ''}<button class="button button--black" type="submit">Search ${arrow}</button><button type="reset" class="filter-reset">Reset</button><p data-filter-status role="status" aria-live="polite"></p></form>`;
 }
 
+const timelineDateFormat = new Intl.DateTimeFormat('en-US', {dateStyle: 'long', timeZone: 'UTC'});
+function timelineDate(date) {
+  return date ? `<time datetime="${e(date)}">${e(timelineDateFormat.format(new Date(`${date}T00:00:00Z`)))}</time>` : '<span>Date not recorded</span>';
+}
+
 export function timelineList(events) {
-  return `<ol class="timeline-list">${events.map(event => `<li data-filter-item data-category="${e((event.dogIds || []).join(' '))}" data-text="${e([event.title, event.description, event.date].join(' ').toLowerCase())}"><time${event.date ? ` datetime="${e(event.date)}"` : ''}>${e(event.date || 'Date not recorded')}${event.dateMeaning?.includes('post date')?' · post date':''}</time><div><h3>${e(event.title)}</h3>${event.description ? `<p>${e(event.description)}</p>` : ''}${(event.mediaIds||[]).map(id=>media.find(m=>m.id===id)).filter(Boolean).map(m=>galleryItem(m)).join('')}${(event.dogIds || []).map(id => dogs.find(d => d.id === id)).filter(Boolean).map(d => `<a class="text-link" href="${dogRoute(d)}">${e(d.name)} ${arrow}</a>`).join('')}</div></li>`).join('')}</ol>`;
+  return `<ol class="timeline-list">${events.map(event => {
+    const eventStories = (event.storyIds || []).map(id => stories.find(story => story.id === id)).filter(Boolean);
+    const eventImages = (event.mediaIds || []).map(id => media.find(record => record.id === id && record.type === 'image')).filter(Boolean);
+    const eventDogs = dogs.filter(dog => (event.dogIds || []).includes(dog.id));
+    const storyLinks = eventStories.map(story => `<li><a class="text-link" href="${e(storyRoute(story))}">${e(story.title)} ${arrow}</a></li>`).join('');
+    const imageLinks = eventImages.map(record => `
+      <li><a class="timeline-image-link" href="${e(record.path)}">
+        ${image(record)}
+        <span><strong>${e(record.editorialTitle || record.caption || 'Open image')}</strong>
+          ${record.kind === 'archival-social-post-screenshot' && record.date ? `<small>Original Facebook post · ${timelineDate(record.date)}</small>` : ''}
+          <span>Open image ${arrow}</span>
+        </span>
+      </a></li>`).join('');
+    return `<li id="${e(event.id)}" tabindex="-1" data-filter-item data-category="${e(eventDogs.map(dog => dog.id).join(' '))}" data-text="${e([event.title,event.description,event.date,...eventDogs.map(dog=>dog.name)].join(' ').toLowerCase())}">
+      <div class="timeline-date">${timelineDate(event.date)}${event.dateMeaning ? `<small>${e(event.dateMeaning)}</small>` : ''}</div>
+      <div class="timeline-event">
+        <h3>${e(event.title)}</h3>
+        ${event.description ? `<p>${e(event.description)}</p>` : ''}
+        ${storyLinks ? `<ul class="timeline-story-links" aria-label="Related stories">${storyLinks}</ul>` : ''}
+        ${imageLinks ? `<ul class="timeline-image-links" aria-label="Source images">${imageLinks}</ul>` : ''}
+        ${eventDogs.map(dog => `<a class="text-link" href="${dogRoute(dog)}">${e(dog.name)} ${arrow}</a>`).join('')}
+      </div>
+    </li>`;
+  }).join('')}</ol>`;
 }
 
 export function associatedStories(dog) {

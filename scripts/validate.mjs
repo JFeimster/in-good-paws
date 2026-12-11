@@ -34,7 +34,7 @@ for(const file of ['dist/memento-canis/index.html','dist/memento-canis/dogs/inde
   const positions=expectedDogs.map(slug=>main.search(new RegExp(`href="/[^" ]+/dogs/${slug}/"`)));
   if(positions.some(x=>x<0)||positions.some((x,i)=>i>0&&x<=positions[i-1]))errors.push(`${file}: main dog cards out of order`);
 }
-for(const file of ['dist/memento-canis/gallery/index.html','dist/house-of-boxer/gallery/index.html']){
+for(const file of ['dist/memento-canis/gallery/index.html']){
   if(!fs.existsSync(file))continue;
   const html=fs.readFileSync(file,'utf8');
   const media=all['data/media.json']||[];

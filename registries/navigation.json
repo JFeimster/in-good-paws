@@ -49,22 +49,13 @@
   {
     "id": "navigation-house-of-boxer",
     "propertyId": "property-house-of-boxer",
-    "primaryAction": {
-      "label": "Meet the Pack",
-      "href": "/house-of-boxer/pack/",
-      "status": "implemented"
-    },
+    "primaryAction": null,
     "items": [
       {
         "label": "The Pack",
         "href": "/house-of-boxer/pack/",
         "status": "implemented",
         "children": [
-          {
-            "label": "Meet the Pack",
-            "href": "/house-of-boxer/pack/",
-            "status": "implemented"
-          },
           {
             "label": "Hercules",
             "href": "/house-of-boxer/dogs/hercules/",
@@ -76,23 +67,18 @@
             "status": "implemented"
           },
           {
-            "label": "Brutus",
-            "href": "/house-of-boxer/dogs/brutus/",
-            "status": "implemented"
-          },
-          {
             "label": "Coco",
             "href": "/house-of-boxer/dogs/coco/",
             "status": "implemented"
           },
           {
-            "label": "Cookie",
-            "href": "/house-of-boxer/dogs/cookie/",
+            "label": "Brutus",
+            "href": "/house-of-boxer/dogs/brutus/",
             "status": "implemented"
           },
           {
-            "label": "Pack History",
-            "href": "/house-of-boxer/timeline/",
+            "label": "Cookie",
+            "href": "/house-of-boxer/dogs/cookie/",
             "status": "implemented"
           }
         ]
@@ -103,13 +89,8 @@
         "status": "implemented",
         "children": [
           {
-            "label": "Latest Stories",
-            "href": "/house-of-boxer/chronicles/",
-            "status": "implemented"
-          },
-          {
             "label": "The Dogs That Made Me",
-            "href": "/house-of-boxer/chronicles/#collections",
+            "href": "/house-of-boxer/chronicles/#the-dogs-that-made-me",
             "status": "implemented"
           }
         ]
@@ -118,18 +99,7 @@
         "label": "Hall of Nonsense",
         "href": "/house-of-boxer/nonsense/",
         "status": "implemented",
-        "children": [
-          {
-            "label": "The Usual Mutts",
-            "href": "/house-of-boxer/nonsense/#usual-mutts",
-            "status": "implemented"
-          },
-          {
-            "label": "Caption Studio",
-            "href": "/house-of-boxer/nonsense/#caption-studio",
-            "status": "implemented"
-          }
-        ]
+        "children": []
       },
       {
         "label": "Gallery",
@@ -137,18 +107,8 @@
         "status": "implemented",
         "children": [
           {
-            "label": "Photography & Portraits",
-            "href": "/house-of-boxer/gallery/",
-            "status": "implemented"
-          },
-          {
-            "label": "Videos",
+            "label": "Films",
             "href": "/house-of-boxer/videos/",
-            "status": "implemented"
-          },
-          {
-            "label": "Character Cards",
-            "href": "/house-of-boxer/pack/",
             "status": "implemented"
           }
         ]
@@ -157,18 +117,7 @@
         "label": "Timeline",
         "href": "/house-of-boxer/timeline/",
         "status": "implemented",
-        "children": [
-          {
-            "label": "Family History",
-            "href": "/house-of-boxer/timeline/",
-            "status": "implemented"
-          },
-          {
-            "label": "Pack Relationships",
-            "href": "/house-of-boxer/timeline/#relationships",
-            "status": "implemented"
-          }
-        ]
+        "children": []
       },
       {
         "label": "Legacy",
@@ -176,13 +125,8 @@
         "status": "implemented",
         "children": [
           {
-            "label": "The Forever Pack",
-            "href": "/house-of-boxer/legacy/",
-            "status": "implemented"
-          },
-          {
-            "label": "Memento Canis",
-            "href": "/memento-canis/",
+            "label": "Memento Canis Memorials",
+            "href": "/memento-canis/memorials/",
             "status": "implemented"
           }
         ]
