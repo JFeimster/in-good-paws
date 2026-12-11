@@ -568,3 +568,9 @@ body:has(.riot-home) .footer-bottom span:nth-child(2)::after {
   .riot-scraps b:nth-child(2), .riot-scraps b:nth-child(3) { margin-left: 0; }
   .riot-alibis img { right: -7%; bottom: 16px; width: 70%; height: 75%; }
 }
+
+/* Curved display lettering for the two editorial headings. */
+.riot-feature h2.riot-arched-heading { display: block; width: 100%; margin: 0 0 12px; transform: none; }
+.riot-arched-heading svg { display: block; width: 100%; height: auto; overflow: visible; fill: currentColor; font-family: Impact, 'Arial Black', sans-serif; font-size: 42px; font-weight: 900; letter-spacing: -1px; }
+.riot-arched-chronicles svg { font-size: 38px; }
+.riot-arched-chronicles { background: linear-gradient(transparent 55%, var(--yellow) 55%, var(--yellow) 91%, transparent 91%); }
