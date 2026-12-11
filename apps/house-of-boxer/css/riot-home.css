@@ -862,7 +862,17 @@ body:has(.riot-home) .footer-bottom span:nth-child(2)::after {
   .riot-feature:nth-child(2) { border-right: 0; }
   .riot-feature:last-child { grid-column: 1 / -1; min-height: 210px; border-top: 3px solid var(--ink); }
   .riot-feature h2.riot-arched-heading { max-width: 236px; }
+  .riot-feature-essay > div:first-child { width: 51%; }
+  .riot-feature-essay .riot-feature-photo { width: 48%; }
+  .riot-feature-nonsense h2 { font-size: clamp(30px, 4.5vw, 43px); }
   .riot-pack-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 11px; }
+}
+
+@media (min-width: 781px) and (max-width: 900px) {
+  body:has(.riot-home) .site-header { padding-inline: 14px; gap: 8px; }
+  body:has(.riot-home) .brand strong { font-size: 21px; }
+  body:has(.riot-home) .site-header nav { gap: 4px; }
+  body:has(.riot-home) .nav-group:nth-last-child(-n+2) .nav-dropdown { left: auto; right: 0; }
 }
 
 @media (max-width: 900px) {
@@ -887,7 +897,7 @@ body:has(.riot-home) .footer-bottom span:nth-child(2)::after {
   .riot-hero-copy { padding-top: 26px; }
   .riot-hero h1 { font-size: clamp(56px, 14.5vw, 78px); }
   .riot-hero-copy p { max-width: 190px; font-size: 13px; }
-  .riot-hero-dog { left: 10%; width: 64%; top: clamp(145px, 39vw, 171px); bottom: auto; }
+  .riot-hero-dog { left: 10%; width: 64%; top: clamp(161px, 46vw, 190px); bottom: auto; }
   .riot-crown { left: 61%; top: 9%; }
   .riot-hero-heart { left: 60%; top: 48%; font-size: 36px; }
   .riot-scraps { top: 42%; bottom: 9%; right: 3%; }
