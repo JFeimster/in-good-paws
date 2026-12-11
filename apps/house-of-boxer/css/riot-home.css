@@ -653,3 +653,247 @@ body:has(.riot-home) .footer-bottom span:nth-child(2)::after {
   .riot-hero-heart { left: 69%; top: 48%; font-size: 42px; }
   .riot-alibis p { max-width: 190px; font-size: 13px; }
 }
+
+/* Set the proportions of the printed cover and keep each breakpoint readable. */
+.riot-home {
+  --riot-stock: url('/shared/assets/editorial/house-of-boxer/canine-riot/riot-paper-texture.webp');
+}
+
+.riot-hero-main {
+  background: linear-gradient(#fffaf0cf, #fffaf0cf), var(--riot-stock) center / 560px;
+}
+.riot-burst {
+  background: linear-gradient(#e71c22e0, #e71c22e0), var(--riot-stock) center / 460px;
+}
+.riot-hero h1 {
+  letter-spacing: -.025em;
+  font-weight: 400;
+  white-space: nowrap;
+}
+.riot-hero-copy p {
+  box-shadow: none;
+  clip-path: polygon(1% 6%, 98% 0, 97% 19%, 100% 34%, 98% 74%, 100% 93%, 3% 100%, 1% 81%, 2% 60%, 0 42%);
+  padding: 8px 13px;
+}
+.riot-scraps b {
+  border: 0;
+  padding: 7px 8px;
+  clip-path: polygon(1% 3%, 99% 0, 97% 31%, 100% 48%, 98% 100%, 2% 96%, 3% 66%, 0 48%);
+  text-shadow: none;
+}
+.riot-alibis {
+  background: linear-gradient(#fffaf0d9, #fffaf0d9), var(--riot-stock) center / 460px;
+}
+.riot-alibis h2 {
+  color: var(--cream);
+  font-weight: 400;
+  letter-spacing: .005em;
+  line-height: .94;
+  text-shadow: 2px 2px 0 #611213;
+  white-space: nowrap;
+}
+.riot-alibis h2::before {
+  inset: -8px -15px -7px -8px;
+  transform: rotate(-2deg);
+  background: linear-gradient(#be1519da, #be1519da), var(--riot-stock) center / 410px;
+}
+.riot-alibis p {
+  width: fit-content;
+  max-width: 170px;
+  padding: 0;
+  background: none;
+  box-shadow: none;
+  transform: none;
+}
+.riot-alibis img {
+  width: auto;
+  max-width: none;
+  height: var(--profile-height);
+  right: calc(var(--profile-height) * -.34);
+  bottom: 0;
+}
+.riot-alibis::after {
+  right: -4%;
+  bottom: 14%;
+  height: 88%;
+  width: 54%;
+  background: linear-gradient(#ffd500df, #ffd500df), var(--riot-stock) center / 380px;
+}
+.riot-check { width: 48%; left: auto; right: 0; }
+
+.riot-feature {
+  background-image: linear-gradient(#fffaf092, #fffaf092), var(--riot-stock);
+  background-blend-mode: normal;
+}
+.riot-feature-nonsense { background-image: linear-gradient(#151515f2, #151515f2), var(--riot-stock); }
+.riot-feature h2.riot-arched-heading { margin-bottom: 9px; }
+.riot-arched-heading svg { font-weight: 400; letter-spacing: .15px; }
+.riot-feature h2.riot-arched-chronicles {
+  background: linear-gradient(transparent 54%, var(--yellow) 54%, var(--yellow) 90%, transparent 90%);
+  transform: rotate(-2deg);
+}
+.riot-feature-essay::after { width: 59%; height: 12px; }
+.riot-feature-nonsense h2 {
+  font-family: Impact, 'Arial Black', sans-serif;
+  font-weight: 400;
+  letter-spacing: .005em;
+}
+
+.riot-pack { padding: 15px 1.2% 18px; }
+.riot-pack-heading h2 {
+  font-family: Impact, 'Arial Black', sans-serif;
+  font-weight: 400;
+  letter-spacing: .005em;
+  font-size: clamp(33px, 4.4vw, 50px);
+  transform: rotate(-3deg);
+}
+.riot-dog {
+  border-width: 2px;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+.riot-dog a {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.riot-dog-photo {
+  align-self: stretch;
+  height: auto;
+  aspect-ratio: 1.14;
+}
+.riot-dog-photo::before {
+  background:
+    radial-gradient(circle, #15151589 1px, transparent 1.4px) 0 0 / 7px 7px,
+    var(--riot-stock) center / 330px;
+  mix-blend-mode: multiply;
+  opacity: .46;
+}
+.riot-dog-photo img, .riot-dog-cookie .riot-dog-photo img {
+  object-fit: cover;
+  object-position: center top;
+}
+.riot-dog h3 {
+  display: block;
+  max-width: 100%;
+  font-weight: 400;
+  font-size: clamp(23px, 2.4vw, 36px);
+  letter-spacing: .015em;
+  white-space: nowrap;
+}
+.riot-title {
+  padding-inline: 7px;
+  margin: 4px 0;
+  background: #f9e2a1;
+  clip-path: polygon(0 4%, 98% 0, 97% 22%, 100% 57%, 97% 100%, 1% 93%, 2% 68%);
+}
+.riot-card-link {
+  align-self: stretch;
+  letter-spacing: normal;
+  padding: 3px 0 0;
+}
+.riot-traits { padding: 0; gap: 3px; }
+.riot-traits span {
+  padding: 3px 4px;
+  font-size: 10px;
+  border: 1.5px solid var(--ink);
+  border-radius: 4px;
+  transform: none;
+}
+.riot-traits span:nth-child(n) { color: var(--ink); background: var(--cream); transform: none; }
+.riot-card-arrow {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 23px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--cream);
+  font-size: 16px;
+  line-height: 1;
+}
+.riot-dog-accessory-brutus { top: 18%; left: 15%; width: 56%; }
+.riot-dog-accessory-coco { top: 5%; left: 13%; width: 23%; }
+.riot-discovery h3 {
+  font-family: Impact, 'Arial Black', sans-serif;
+  font-weight: 400;
+  letter-spacing: .015em;
+  transform: rotate(-2deg);
+}
+
+@media (min-width: 1181px) {
+  .riot-hero, .riot-hero-main { min-height: clamp(342px, 25vw, 420px); }
+  .riot-hero-copy { width: 46%; padding-top: clamp(20px, 3vw, 48px); }
+  .riot-hero h1 { font-size: clamp(84px, 8vw, 133px); margin-bottom: 12px; }
+  .riot-hero-dog { left: 43%; width: 36%; height: auto; top: -8%; }
+  .riot-crown { left: 10%; top: 0; width: 58px; }
+  .riot-hero-heart { left: 74%; top: 64%; }
+  .riot-scraps { top: 7%; right: 3%; bottom: 9%; }
+  .riot-alibis { --profile-height: clamp(236px, 19.5vw, 338px); padding: 26px 6% 25px 4%; }
+  .riot-alibis > div { width: 71%; gap: 15px; }
+  .riot-alibis h2 { font-size: clamp(39px, 3.4vw, 56px); }
+  .riot-alibis p { max-width: 160px; }
+  .riot-feature { min-height: clamp(220px, 17vw, 282px); padding-block: 16px; }
+  .riot-feature p { margin-bottom: 11px; }
+  .riot-feature .riot-arched-heading { max-width: 258px; }
+  .riot-feature-nonsense > div:first-child { width: 55%; }
+  .riot-feature-nonsense h2 { margin: 8px 0 14px; font-size: clamp(30px, 2.55vw, 44px); white-space: nowrap; }
+  .riot-pack { display: grid; grid-template-columns: minmax(188px, 18%) minmax(0, 1fr); gap: 13px; }
+  .riot-pack-heading { display: block; margin: 0; padding: 4px 2px; }
+  .riot-pack-heading h2 { font-size: clamp(31px, 3vw, 52px); line-height: .97; }
+  .riot-pack-heading h2 :is(span, em) { display: block; }
+  .riot-pack-heading p { max-width: 230px; }
+  .riot-discovery { min-height: 158px; }
+}
+
+@media (min-width: 901px) and (max-width: 1180px) {
+  .riot-hero, .riot-hero-main { min-height: 352px; }
+  .riot-hero-copy { padding-top: 38px; }
+  .riot-hero h1 { font-size: clamp(66px, 7.5vw, 88px); margin-bottom: 18px; }
+  .riot-hero-dog { left: 38%; width: 42%; top: -3%; height: auto; }
+  .riot-hero-heart { left: 69%; top: 64%; }
+  .riot-alibis { --profile-height: 235px; padding-top: 29px; }
+  .riot-alibis > div { gap: 16px; }
+}
+
+@media (min-width: 651px) and (max-width: 1180px) {
+  .riot-features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .riot-feature { min-height: 246px; padding: 18px; }
+  .riot-feature:nth-child(2) { border-right: 0; }
+  .riot-feature:last-child { grid-column: 1 / -1; min-height: 210px; border-top: 3px solid var(--ink); }
+  .riot-feature h2.riot-arched-heading { max-width: 236px; }
+  .riot-pack-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 11px; }
+}
+
+@media (max-width: 900px) {
+  .riot-hero { display: block; min-height: 0; }
+  .riot-hero-main { min-height: clamp(345px, 57vw, 433px); }
+  .riot-hero-copy { width: 65%; padding: 22px 0 0 5%; }
+  .riot-hero h1 { font-size: clamp(61px, 11.4vw, 105px); margin: 9px 0 12px; }
+  .riot-hero-copy p { max-width: 225px; }
+  .riot-hero-dog { left: 47%; top: -4%; width: 35%; height: auto; }
+  .riot-crown { left: 7%; top: 1%; width: 42px; }
+  .riot-scraps { top: 14%; bottom: 11%; right: 3%; }
+  .riot-scraps b { font-size: clamp(12px, 2.35vw, 19px); }
+  .riot-hero-heart { left: 68%; top: 60%; }
+  .riot-alibis { --profile-height: 240px; min-height: 254px; border: 0; border-top: 4px solid var(--ink); padding: 24px 5%; }
+  .riot-alibis > div { gap: 15px; }
+  .riot-alibis h2 { font-size: clamp(32px, 5.8vw, 48px); }
+  .riot-alibis p { max-width: 185px; }
+}
+
+@media (max-width: 550px) {
+  .riot-hero-main { min-height: clamp(375px, 108vw, 454px); }
+  .riot-hero-copy { padding-top: 26px; }
+  .riot-hero h1 { font-size: clamp(56px, 14.5vw, 78px); }
+  .riot-hero-copy p { max-width: 190px; font-size: 13px; }
+  .riot-hero-dog { left: 10%; width: 64%; top: clamp(145px, 39vw, 171px); bottom: auto; }
+  .riot-crown { left: 61%; top: 9%; }
+  .riot-hero-heart { left: 60%; top: 48%; font-size: 36px; }
+  .riot-scraps { top: 42%; bottom: 9%; right: 3%; }
+  .riot-scraps b { padding: 4px 5px; }
+  .riot-alibis { --profile-height: clamp(165px, 47vw, 220px); min-height: 242px; }
+  .riot-alibis p { max-width: 138px; }
+  .riot-dog h3 { font-size: clamp(23px, 6.7vw, 33px); }
+  .riot-traits span { font-size: 9px; }
+}
