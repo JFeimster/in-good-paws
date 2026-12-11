@@ -540,3 +540,31 @@ body:has(.riot-home) .footer-bottom span:nth-child(2)::after {
   .riot-alibis img { height: 75%; width: 66%; }
   .riot-feature { min-height: 270px; }
 }
+
+/* Homepage composition across wide and compact screens. */
+.riot-alibis img { z-index: 2; width: 78%; height: 76%; right: -8%; bottom: 18px; object-fit: contain; object-position: right bottom; }
+.riot-alibis::after { content: ''; position: absolute; right: -5%; bottom: 8%; width: 55%; height: 65%; z-index: 0; background: var(--yellow); clip-path: polygon(35% 0, 48% 20%, 73% 0, 76% 25%, 100% 14%, 86% 46%, 100% 63%, 78% 72%, 86% 100%, 52% 85%, 26% 100%, 23% 72%, 0 60%, 20% 42%, 8% 15%); }
+.riot-pack-heading p { margin: 12px 0 0; max-width: 470px; font-size: 15px; }
+.riot-feature h2 { display: inline-block; transform: rotate(-3deg); }
+.riot-feature h2 em, .riot-feature h2 mark { display: inline-block; transform: rotate(2deg); }
+@media (min-width: 760px) and (max-width: 1180px) {
+  .riot-scraps { display: grid; right: 1%; top: 7%; bottom: 8%; gap: 0; }
+  .riot-scraps b { font-size: clamp(10px, 1.3vw, 15px); padding: 4px; }
+  .riot-scraps b:nth-child(2), .riot-scraps b:nth-child(3) { margin-left: 0; }
+  .riot-features { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .riot-feature, .riot-feature:last-child { grid-column: auto; min-height: 285px; border-top: 0; border-right: 3px solid var(--ink); padding: 20px 8px; }
+  .riot-feature:last-child { border-right: 0; }
+  .riot-feature > div:first-child { width: 58%; }
+  .riot-feature h2 { font-size: clamp(19px, 2.3vw, 28px); overflow-wrap: anywhere; }
+  .riot-pack-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 7px; }
+  .riot-dog-photo { height: clamp(135px, 18vw, 205px); }
+  .riot-dog h3 { font-size: clamp(23px, 3vw, 33px); }
+  .riot-traits { gap: 2px; }
+  .riot-traits span { padding: 4px; font-size: 9px; }
+}
+@media (max-width: 759px) {
+  .riot-scraps { display: grid; top: auto; bottom: 24px; right: 8px; gap: 4px; }
+  .riot-scraps b { font-size: 12px; padding: 3px 5px; }
+  .riot-scraps b:nth-child(2), .riot-scraps b:nth-child(3) { margin-left: 0; }
+  .riot-alibis img { right: -7%; bottom: 16px; width: 70%; height: 75%; }
+}
