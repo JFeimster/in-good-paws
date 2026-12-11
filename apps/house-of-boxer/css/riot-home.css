@@ -371,7 +371,7 @@ body:has(.riot-home) .site-footer { padding-block: 26px 18px; }
 body:has(.riot-home) .footer-bottom { margin-top: 20px; }
 body:has(.riot-home) .footer-bottom span:nth-child(2) { font-size: 0; }
 body:has(.riot-home) .footer-bottom span:nth-child(2)::after {
-  content: 'Family archive · Authentic portraits'; font-size: 11px;
+  content: 'Stories from the family archive'; font-size: 11px;
 }
 /*
  * Tablet and compact-desktop editorial break: full five-card/four-module
@@ -574,3 +574,38 @@ body:has(.riot-home) .footer-bottom span:nth-child(2)::after {
 .riot-arched-heading svg { display: block; width: 100%; height: auto; overflow: visible; fill: currentColor; font-family: Impact, 'Arial Black', sans-serif; font-size: 42px; font-weight: 900; letter-spacing: -1px; }
 .riot-arched-chronicles svg { font-size: 38px; }
 .riot-arched-chronicles { background: linear-gradient(transparent 55%, var(--yellow) 55%, var(--yellow) 91%, transparent 91%); }
+
+/* Print-inspired finishing details drawn from the Canine Riot reference. */
+.riot-home { background-image: linear-gradient(#fffaf0c9,#fffaf0c9), url('/shared/assets/editorial/house-of-boxer/canine-riot/riot-paper-texture.webp'); }
+.riot-hero-copy { width: 49%; }
+.riot-hero h1 { font-family: Impact, 'Arial Black', sans-serif; font-size: clamp(78px, 8vw, 125px); letter-spacing: -.045em; }
+.riot-hero-dog { left: 36%; width: 54%; }
+.riot-scraps b { border: 2px solid var(--cream); text-shadow: 1px 0 currentColor; }
+.riot-alibis h2 { font-family: Impact, 'Arial Black', sans-serif; font-size: clamp(37px, 3.7vw, 55px); letter-spacing: -.025em; }
+.riot-alibis > div { width: 68%; gap: 24px; }
+.riot-feature { background-image: url('/shared/assets/editorial/house-of-boxer/canine-riot/riot-paper-texture.webp'); background-blend-mode: multiply; }
+.riot-feature-nonsense { background-image: none; }
+.riot-feature p { font-size: clamp(13px,1.05vw,16px); }
+.riot-feature-essay .riot-feature-photo { clip-path: polygon(4% 2%,99% 0,100% 97%,2% 100%,0 82%); }
+.riot-dog-sticker { border-radius: 0; background: transparent; border: 0; box-shadow: none; color: var(--ink); text-shadow: 2px 2px var(--cream); }
+.riot-traits span { border-radius: 999px; }
+@media (min-width: 1250px) {
+  .riot-pack { display: grid; grid-template-columns: minmax(165px, 1.1fr) minmax(0, 5fr); gap: 16px; align-items: stretch; }
+  .riot-pack-heading { display: block; margin: 0; }
+  .riot-pack-heading h2 { font-family: Impact, 'Arial Black', sans-serif; font-size: clamp(38px,4vw,64px); line-height: .9; }
+  .riot-pack-heading p { max-width: 230px; }
+  .riot-pack-grid { align-items: stretch; }
+  .riot-dog h3 { font-size: clamp(25px, 2.3vw, 38px); }
+  .riot-traits span { padding: 4px; font-size: 10px; }
+}
+@media (max-width: 900px) {
+  .riot-hero h1 { font-size: clamp(54px, 7.5vw, 75px); }
+  .riot-alibis h2 { font-size: clamp(29px, 4vw, 38px); }
+}
+@media (max-width: 650px) {
+  .riot-hero-copy { width: 70%; }
+  .riot-hero h1 { font-size: clamp(52px, 12vw, 72px); }
+  .riot-hero-dog { left: 30%; width: 85%; }
+  .riot-alibis > div { width: 65%; gap: 18px; }
+  .riot-alibis h2 { font-size: clamp(33px, 9vw, 47px); }
+}
