@@ -12,44 +12,60 @@
       },
       {
         "label": "The Dogs",
-        "href": null,
-        "status": "planned",
+        "href": "/pack/",
+        "status": "implemented",
         "children": []
       },
       {
-        "label": "Read & Explore",
-        "href": null,
-        "status": "planned",
+        "label": "Stories",
+        "href": "/stories/",
+        "status": "implemented",
         "children": []
       },
       {
         "label": "Community",
-        "href": null,
-        "status": "planned",
+        "href": "/community/",
+        "status": "implemented",
         "children": []
       },
       {
-        "label": "Galleries",
-        "href": null,
-        "status": "planned",
+        "label": "Gallery",
+        "href": "/gallery/",
+        "status": "implemented",
         "children": []
       },
       {
         "label": "Remember",
-        "href": null,
-        "status": "planned",
+        "href": "/remembrance/",
+        "status": "implemented",
         "children": []
       },
       {
-        "label": "Membership",
-        "href": null,
-        "status": "planned",
+        "label": "Experiences",
+        "href": "/experiences/",
+        "status": "implemented",
+        "children": []
+      },
+      {
+        "label": "About",
+        "href": "/about/",
+        "status": "implemented",
+        "children": []
+      },
+      {
+        "label": "Search",
+        "href": "/search/",
+        "status": "implemented",
         "children": []
       }
     ],
     "ecosystemSwitcher": {
-      "status": "planned",
-      "items": []
+      "status": "implemented",
+      "items": [
+        { "label": "The House of Boxer", "href": "/house-of-boxer/", "status": "implemented" },
+        { "label": "Memento Canis", "href": "/memento-canis/", "status": "implemented" },
+        { "label": "The Goodest Company", "href": "/goodest-company/", "status": "implemented" }
+      ]
     }
   },
   {
