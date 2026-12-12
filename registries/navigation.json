@@ -5,6 +5,12 @@
     "primaryAction": null,
     "items": [
       {
+        "label": "Explore",
+        "href": "/explore/",
+        "status": "implemented",
+        "children": []
+      },
+      {
         "label": "The Dogs",
         "href": null,
         "status": "planned",

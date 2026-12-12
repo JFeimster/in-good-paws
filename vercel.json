@@ -2,12 +2,5 @@
   "version": 2,
   "buildCommand": "npm run check",
   "outputDirectory": "dist",
-  "cleanUrls": true,
-  "redirects": [
-    {
-      "source": "/",
-      "destination": "/house-of-boxer/",
-      "permanent": false
-    }
-  ]
+  "cleanUrls": true
 }

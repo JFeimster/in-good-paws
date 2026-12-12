@@ -6,7 +6,7 @@
   "tagline": "A life shared with good dogs.",
   "route": "/",
   "primaryThemeId": "theme-04",
-  "status": "planned",
+  "status": "prototype",
   "public": true,
   "variationIds": [
     "variation-portal-noble-beasts",
